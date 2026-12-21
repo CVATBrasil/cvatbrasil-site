@@ -22,6 +22,7 @@ TODAY       = date.today().isoformat()   # data de lastmod para páginas sem dat
 STATIC_PAGES = [
     # path                                  changefreq  priority  lastmod
     ('/',                                   'weekly',   '1.0',    TODAY),
+    ('/pages/treinamentos/mba-consultoria-empresarial.html', 'weekly', '1.0', TODAY),
     ('/pages/treinamentos',                 'monthly',  '0.9',    TODAY),
     ('/pages/diagnostico',                  'monthly',  '0.8',    TODAY),
     ('/pages/solucoes/cvat',                'monthly',  '0.8',    TODAY),
