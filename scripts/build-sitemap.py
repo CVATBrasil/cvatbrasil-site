@@ -23,12 +23,8 @@ STATIC_PAGES = [
     # path                                  changefreq  priority  lastmod
     ('/',                                   'weekly',   '1.0',    TODAY),
     ('/pages/treinamentos/mba-consultoria-empresarial.html', 'weekly', '1.0', TODAY),
-    ('/pages/treinamentos',                 'monthly',  '0.9',    TODAY),
+    ('/pages/treinamentos/cvat-aplicado.html', 'monthly', '0.9', TODAY),
     ('/pages/diagnostico',                  'monthly',  '0.8',    TODAY),
-    ('/pages/solucoes/cvat',                'monthly',  '0.8',    TODAY),
-    ('/pages/para-empresas',                'monthly',  '0.7',    TODAY),
-    ('/pages/para-rh',                      'monthly',  '0.7',    TODAY),
-    ('/pages/para-consultores',             'monthly',  '0.7',    TODAY),
     ('/pages/blog/',                        'weekly',   '0.8',    TODAY),
     ('/pages/sobre',                        'monthly',  '0.6',    TODAY),
     ('/pages/contato',                      'monthly',  '0.6',    TODAY),

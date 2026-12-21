@@ -10,12 +10,18 @@ RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 # Usamos Redirect (mod_alias) em vez de RewriteRule para garantir que
 # o redirect ocorra antes do filesystem check, mesmo com pastas físicas.
 # EXCEÇÃO: /braspress/ não entra aqui — URL fora de escopo permanente
-Redirect 301 /empresarios-cvat/              /pages/treinamentos
-Redirect 301 /recursos-humano-cvat/          /pages/treinamentos
-Redirect 301 /consultor-empresarial-cvat/    /pages/treinamentos
-Redirect 301 /especialista-em-carreira-cvat/ /pages/treinamentos
-Redirect 301 /desenvolvimento-humano-cvat/   /pages/treinamentos
+Redirect 301 /empresarios-cvat/              /pages/treinamentos/mba-consultoria-empresarial.html
+Redirect 301 /recursos-humano-cvat/          /pages/treinamentos/mba-consultoria-empresarial.html
+Redirect 301 /consultor-empresarial-cvat/    /pages/treinamentos/mba-consultoria-empresarial.html
+Redirect 301 /especialista-em-carreira-cvat/ /pages/treinamentos/cvat-aplicado.html
+Redirect 301 /desenvolvimento-humano-cvat/   /pages/treinamentos/cvat-aplicado.html
 Redirect 301 /atendimento-individual/        /pages/diagnostico
+Redirect 301 /pages/treinamentos.html         /pages/treinamentos/mba-consultoria-empresarial.html
+Redirect 301 /pages/para-consultores.html     /pages/treinamentos/mba-consultoria-empresarial.html
+Redirect 301 /pages/para-empresas.html        /pages/treinamentos/mba-consultoria-empresarial.html
+Redirect 301 /pages/para-rh.html              /pages/treinamentos/mba-consultoria-empresarial.html
+Redirect 301 /pages/teste-treinamentos.html   /pages/treinamentos/mba-consultoria-empresarial.html
+Redirect 301 /pages/solucoes/cvat.html        /
 
 # ── 3. Diretórios com arquivo .html correspondente → serve internamente
 #       Ex: /pages/treinamentos/ serve treinamentos.html sem redirecionar

@@ -4,38 +4,33 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- SEO primário -->
-  <title>CVAT Brasil — Diagnóstico de Clima e Saúde Mental nas Empresas</title>
-  <meta name="description" content="Plataforma de diagnóstico organizacional, saúde mental e conformidade NR-01. Ferramentas CVAT, COPSOQ III e Gestor NR-01 para empresas brasileiras." />
+  <title>CVAT Brasil | Desenvolva pessoas. Transforme negócios.</title>
+  <meta name="description" content="CVAT Brasil: diagnóstico de valores pessoais e cultura organizacional com o CVAT, criado na Universidade de Cornell, e formação de consultores em gestão de pessoas." />
   <link rel="canonical" href="https://cvatbrasil.com/" />
 
-  <!-- Open Graph -->
   <meta property="og:type"        content="website" />
   <meta property="og:url"         content="https://cvatbrasil.com/" />
-  <meta property="og:title"       content="CVAT Brasil — Diagnóstico de Clima e Saúde Mental" />
-  <meta property="og:description" content="Ferramentas científicas para diagnóstico organizacional, riscos psicossociais e conformidade com a NR-01." />
-  <meta property="og:image"       content="https://cvatbrasil.com/assets/img/og-home.webp" />
+  <meta property="og:site_name"   content="CVAT Brasil" />
   <meta property="og:locale"      content="pt_BR" />
-
-  <!-- Twitter Card -->
+  <meta property="og:title"       content="CVAT Brasil | Desenvolva pessoas. Transforme negócios." />
+  <meta property="og:description" content="Diagnóstico de valores pessoais e cultura organizacional com o CVAT e formação de consultores em gestão de pessoas." />
+  <meta property="og:image"       content="https://cvatbrasil.com/assets/img/og-home.jpg" />
+  <meta property="og:image:width"  content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta name="twitter:card"        content="summary_large_image" />
-  <meta name="twitter:title"       content="CVAT Brasil — Clima e Saúde Mental" />
-  <meta name="twitter:description" content="Diagnóstico organizacional, COPSOQ III e conformidade NR-01 para empresas." />
-  <meta name="twitter:image"       content="https://cvatbrasil.com/assets/img/og-home.webp" />
-
-  <!-- Fontes -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'" />
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" /></noscript>
-
-  <!-- CSS -->
-  <link rel="stylesheet" href="./assets/css/main.css" />
-  <link rel="stylesheet" href="./assets/css/components.css" />
+  <meta name="twitter:title"       content="CVAT Brasil | Desenvolva pessoas. Transforme negócios." />
+  <meta name="twitter:description" content="Diagnóstico de valores pessoais e cultura organizacional com o CVAT e formação de consultores em gestão de pessoas." />
+  <meta name="twitter:image"       content="https://cvatbrasil.com/assets/img/og-home.jpg" />
 
   <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="./assets/css/main.css" />
+  <link rel="stylesheet" href="./assets/css/components.css" />
+  <link rel="preload" href="components/header.html" as="fetch" crossorigin />
+  <link rel="preload" href="components/footer.html" as="fetch" crossorigin />
 
-  <!-- Schema.org JSON-LD -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -44,15 +39,14 @@
         "@type": "Organization",
         "@id": "https://cvatbrasil.com/#organization",
         "name": "CVAT Brasil",
+        "legalName": "CVAT Brasil Treinamentos e Consultoria LTDA",
         "url": "https://cvatbrasil.com",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://cvatbrasil.com/assets/img/favicon.svg"
-        },
-        "description": "Plataforma de diagnóstico organizacional, saúde mental e conformidade NR-01 para empresas brasileiras.",
+        "logo": "https://cvatbrasil.com/assets/img/logo_cvat.webp",
+        "description": "Diagnóstico de valores pessoais e cultura organizacional com o CVAT e formação de consultores em gestão de pessoas.",
         "contactPoint": {
           "@type": "ContactPoint",
           "email": "cvat@cvatbrasil.com",
+          "telephone": "+55-11-98287-8486",
           "contactType": "customer service",
           "availableLanguage": "Portuguese"
         }
@@ -62,642 +56,230 @@
         "@id": "https://cvatbrasil.com/#website",
         "url": "https://cvatbrasil.com",
         "name": "CVAT Brasil",
-        "description": "Diagnóstico organizacional, saúde mental e conformidade NR-01.",
-        "publisher": { "@id": "https://cvatbrasil.com/#organization" },
-        "potentialAction": {
-          "@type": "SearchAction",
-          "target": "https://cvatbrasil.com/pages/blog/?q={search_term_string}",
-          "query-input": "required name=search_term_string"
-        }
+        "publisher": { "@id": "https://cvatbrasil.com/#organization" }
       }
     ]
   }
   </script>
-  <link rel="preload" href="components/header.html" as="fetch" crossorigin />
-  <link rel="preload" href="components/footer.html" as="fetch" crossorigin />
-  <link rel="preload" href="components/clientes-section.html" as="fetch" crossorigin />
-</head>
-<body>
 
-  <!-- Skip navigation -->
-  <a href="#main-content" class="skip-link">Ir para o conteúdo principal</a>
-
-  <!-- Page loader -->
-  <div class="page-loader" id="page-loader" aria-hidden="true">
-    <div class="loader-spinner"></div>
-  </div>
-
-  <!-- Faixa de anúncio -->
-  <div class="announcement-bar" role="note" aria-label="Novidade CVAT Brasil">
-    <a href="./pages/treinamentos/mba-consultoria-empresarial.html" class="announcement-link">
-      <span class="announcement-new">Novo</span>
-      MBA em Consultoria Empresarial e DHO com o CVAT · Pré-venda da 1ª turma
-      <span aria-hidden="true">→</span>
-    </a>
-  </div>
-
-  <!-- Header (injetado via fetch) -->
-  <div id="header-placeholder"></div>
-
-  <!-- ════════════════════════════════════════════════════════
-       CONTEÚDO PRINCIPAL
-  ════════════════════════════════════════════════════════ -->
-  <main id="main-content">
-
-    <!-- ── HERO ─────────────────────────────────────────────── -->
-    <section class="hero" aria-labelledby="hero-heading">
-      <div class="container hero-inner">
-        <div class="hero-content">
-          <a href="./pages/treinamentos/mba-consultoria-empresarial.html" class="hero-mba-pill">
-            <span class="hero-mba-pill-tag">Novo</span>
-            <span class="hero-mba-pill-text">MBA em Consultoria Empresarial e DHO</span>
-            <span class="hero-mba-pill-arrow" aria-hidden="true">→</span>
-          </a>
-          <h1 id="hero-heading">
-            Decisões melhores sobre pessoas<br />
-            começam com <em class="hero-highlight">dados</em><br />
-            – não com percepção.
-          </h1>
-
-          <div class="hero-trust">
-            <span class="hero-trust-item">
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              +50.000 testes realizados
-            </span>
-            <span class="hero-trust-item">
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              +1.200 profissionais habilitados
-            </span>
-            <span class="hero-trust-item">
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              Metodologia validada desde 1980
-            </span>
-          </div>
-        </div>
-
-        <!-- Painel visual do hero -->
-        <div class="hero-visual" aria-hidden="true">
-          <div class="hero-card hero-card--main">
-            <div class="hero-card-header">
-              <span class="hero-card-dot hero-card-dot--green"></span>
-              <span class="hero-card-dot hero-card-dot--yellow"></span>
-              <span class="hero-card-dot hero-card-dot--red"></span>
-              <span class="hero-card-title-bar">Perfil C-VAT — Relatório Individual</span>
-            </div>
-            <div class="hero-card-body">
-              <div class="hero-metric">
-                <span class="hero-metric-label">Perfil Analítico / Colaborativo</span>
-                <div class="hero-metric-bar-wrap">
-                  <div class="hero-metric-bar" style="--w:82%"></div>
-                  <span class="hero-metric-value">82%</span>
-                </div>
-              </div>
-              <div class="hero-metric">
-                <span class="hero-metric-label">Orientação a Resultados</span>
-                <div class="hero-metric-bar-wrap">
-                  <div class="hero-metric-bar hero-metric-bar--green" style="--w:74%"></div>
-                  <span class="hero-metric-value">74%</span>
-                </div>
-              </div>
-              <div class="hero-metric">
-                <span class="hero-metric-label">Resiliência</span>
-                <div class="hero-metric-bar-wrap">
-                  <div class="hero-metric-bar hero-metric-bar--coral" style="--w:68%"></div>
-                  <span class="hero-metric-value">68%</span>
-                </div>
-              </div>
-              <div class="hero-card-chips">
-                <span class="badge badge-green">Valores ✓</span>
-                <span class="badge badge-blue">Comportamentos ✓</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="hero-float hero-float--top">
-            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 3l2 4 4.5.7-3.25 3.17.77 4.5L10 13.25l-4.02 2.12.77-4.5L3.5 7.7 8 7z" fill="var(--color-blue)" stroke="var(--color-blue)" stroke-width=".5"/></svg>
-            <span>+50 mil testes realizados</span>
-          </div>
-          <div class="hero-float hero-float--bottom">
-            <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 2a8 8 0 100 16A8 8 0 0010 2zm0 4v4l3 3" stroke="var(--color-green)" stroke-width="2" stroke-linecap="round"/></svg>
-            <span>Premiado na Ásia — 2015</span>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ── MBA EM DESTAQUE ───────────────────────────────────── -->
-    <section class="mba-home" aria-labelledby="mba-home-heading">
-      <div class="container">
-        <div class="mba-home-inner" data-reveal>
-
-          <div class="mba-home-content">
-            <span class="mba-home-label">Novo · Pós-graduação Lato Sensu · CVAT Brasil × Anhanguera</span>
-            <h2 id="mba-home-heading" class="mba-home-title">MBA em Consultoria Empresarial e DHO com o CVAT</h2>
-            <p class="mba-home-desc">
-              Aprenda a conduzir uma consultoria de gestão de pessoas do começo ao fim:
-              do perfil da alta direção à cultura da empresa, do diagnóstico ao plano
-              de ação com metas e indicadores.
-            </p>
-
-            <ul class="mba-home-facts">
-              <li>360 horas</li><li>9 disciplinas</li><li>EAD</li><li>Início jan/2027</li>
-            </ul>
-
-            <ol class="mba-home-steps" aria-label="Trilha do curso">
-              <li>Perfil e alta direção</li>
-              <li>Carreira e retenção</li>
-              <li>Equipes de vendas</li>
-              <li>Liderança</li>
-              <li>Cultura e riscos psicossociais (NR-01)</li>
-              <li>Consultoria completa</li>
-            </ol>
-
-            <div class="mba-home-ctas">
-              <a href="./pages/treinamentos/mba-consultoria-empresarial.html" class="btn btn-coral btn-lg">Conhecer o MBA</a>
-              <a href="./pages/treinamentos/mba-consultoria-empresarial.html#disciplinas" class="btn btn-lg mba-home-ghost">Ver as 9 disciplinas</a>
-            </div>
-            <p class="mba-home-note">Pré-venda da primeira turma · condição especial até 30/11</p>
-          </div>
-
-          <aside class="mba-home-aside" aria-label="Corpo docente principal">
-            <p class="mba-home-aside-tag">Com quem você aprende</p>
-            <div class="mba-home-prof"><strong>Prof. Dr. Reed Elliot Nelson</strong><span>Criador do CVAT</span></div>
-            <div class="mba-home-prof"><strong>Prof. Dr. Clovis Soler</strong><span>Coordenador · Representante do CVAT no Brasil</span></div>
-            <div class="mba-home-prof"><strong>Max Gines</strong><span>Master Trainer da ferramenta CVAT</span></div>
-            <p class="mba-home-quote">"Dado sem teoria vira relatório. Teoria sem dado vira opinião."</p>
-          </aside>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ── LOGOS / PROVA SOCIAL ──────────────────────────────── -->
-    <section class="social-proof section" aria-labelledby="social-proof-heading">
-      <div class="container">
-        <p id="social-proof-heading" class="social-proof-label">
-          +44 empresas e profissionais que aplicam o C-VAT no Brasil
-        </p>
-      </div>
-      <div class="logo-marquee" aria-label="Empresas clientes" role="list">
-        <div class="logo-marquee-track">
-          <span class="logo-item" role="listitem">Colombo Agroindústria</span>
-          <span class="logo-item" role="listitem">Instituto Maurício Sampaio</span>
-          <span class="logo-item" role="listitem">PROMAXI</span>
-          <span class="logo-item" role="listitem">IRKO</span>
-          <span class="logo-item" role="listitem">EXPLAIN</span>
-          <span class="logo-item" role="listitem">BRASPRESS</span>
-          <span class="logo-item" role="listitem">FCONTROL</span>
-          <span class="logo-item" role="listitem">Instituto Conecte</span>
-          <span class="logo-item" role="listitem">VENDA ON</span>
-          <span class="logo-item" role="listitem">LADO HUMANO</span>
-          <span class="logo-item" role="listitem">Rede Passionista de Educação</span>
-          <span class="logo-item" role="listitem">FRCdigital</span>
-          <span class="logo-item" role="listitem">Postos SIMON</span>
-          <span class="logo-item" role="listitem">RHEMA Desenvolvimento</span>
-          <span class="logo-item" role="listitem">Soc. Paranaense de Medicina</span>
-          <span class="logo-item" role="listitem">E³ Escola de Educação Executiva</span>
-          <span class="logo-item" role="listitem">MOSCAMED Brasil</span>
-          <!-- duplicata para loop contínuo -->
-          <span class="logo-item" aria-hidden="true">Colombo Agroindústria</span>
-          <span class="logo-item" aria-hidden="true">Instituto Maurício Sampaio</span>
-          <span class="logo-item" aria-hidden="true">PROMAXI</span>
-          <span class="logo-item" aria-hidden="true">IRKO</span>
-          <span class="logo-item" aria-hidden="true">EXPLAIN</span>
-          <span class="logo-item" aria-hidden="true">BRASPRESS</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- ── TREINAMENTOS ──────────────────────────────────────── -->
-    <section class="section bg-gray-100" id="treinamentos" aria-labelledby="trainings-heading">
-      <div class="container">
-        <header class="section-header centered" data-reveal>
-          <span class="section-label">Treinamentos</span>
-          <h2 id="trainings-heading" class="section-title">
-            Formação com certificação MEC
-          </h2>
-          <p class="section-desc">
-            Ferramentas validadas internacionalmente para diagnóstico de riscos psicossociais e conformidade com a NR-01.
-          </p>
-        </header>
-
-        <div class="trainings-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:var(--space-6);margin-top:var(--space-8);">
-
-          <article class="solution-item" style="background:var(--color-white);border-radius:var(--radius-lg);padding:var(--space-8);border:1.5px solid var(--color-gray-200);display:flex;flex-direction:column;gap:var(--space-4);" data-reveal data-reveal-delay="1">
-            <div style="display:flex;align-items:center;gap:var(--space-3);">
-              <div style="width:48px;height:48px;border-radius:var(--radius-md);background:var(--color-blue-light);display:flex;align-items:center;justify-content:center;flex-shrink:0;" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4M7 2h10a2 2 0 012 2v16a2 2 0 01-2 2H7a2 2 0 01-2-2V4a2 2 0 012-2z" stroke="var(--color-blue)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </div>
-              <span class="badge badge-blue">HSE-IT</span>
-            </div>
-            <h3 style="font-family:var(--font-display);font-size:1.2rem;font-weight:700;color:var(--color-blue-dark);line-height:1.3;">HSE-IT — Rastreio de Riscos Psicossociais</h3>
-            <p style="font-size:var(--text-sm);color:var(--color-gray-600);line-height:1.65;flex:1;">
-              Ferramenta baseada nos padrões do Health and Safety Executive britânico. 35 questões, 6 dimensões, resultado em minutos. Com certificação MEC.
-            </p>
-            <a href="https://gestornr01.com.br/cursos/hse-it" class="btn btn-primary" style="align-self:flex-start;">
-              Conhecer o HSE-IT
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
-          </article>
-
-          <article class="solution-item" style="background:var(--color-white);border-radius:var(--radius-lg);padding:var(--space-8);border:1.5px solid var(--color-gray-200);display:flex;flex-direction:column;gap:var(--space-4);" data-reveal data-reveal-delay="2">
-            <div style="display:flex;align-items:center;gap:var(--space-3);">
-              <div style="width:48px;height:48px;border-radius:var(--radius-md);background:var(--color-blue-light);display:flex;align-items:center;justify-content:center;flex-shrink:0;" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="var(--color-blue)" stroke-width="2"/><path d="M12 8v4l3 3" stroke="var(--color-blue)" stroke-width="2" stroke-linecap="round"/></svg>
-              </div>
-              <span class="badge badge-blue">COPSOQ III</span>
-            </div>
-            <h3 style="font-family:var(--font-display);font-size:1.2rem;font-weight:700;color:var(--color-blue-dark);line-height:1.3;">COPSOQ III — Padrão Internacional de Avaliação</h3>
-            <p style="font-size:var(--text-sm);color:var(--color-gray-600);line-height:1.65;flex:1;">
-              Instrumento validado em mais de 30 países. Avalia riscos e fatores de proteção à saúde mental em conformidade total com a NR-01 e o PGR.
-            </p>
-            <a href="https://gestornr01.com.br/cursos/copsoq" class="btn btn-primary" style="align-self:flex-start;">
-              Conhecer o COPSOQ III
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" linejoin="round"/></svg>
-            </a>
-          </article>
-
-          <article class="solution-item" style="background:var(--color-white);border-radius:var(--radius-lg);padding:var(--space-8);border:1.5px solid var(--color-gray-200);display:flex;flex-direction:column;gap:var(--space-4);" data-reveal data-reveal-delay="3">
-            <div style="display:flex;align-items:center;gap:var(--space-3);">
-              <div style="width:48px;height:48px;border-radius:var(--radius-md);background:var(--color-blue-light);display:flex;align-items:center;justify-content:center;flex-shrink:0;" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="3" stroke="var(--color-blue)" stroke-width="2"/><path d="M8 12h8M8 8h5M8 16h3" stroke="var(--color-blue)" stroke-width="2" stroke-linecap="round"/></svg>
-              </div>
-              <span class="badge badge-blue">NR-01</span>
-            </div>
-            <h3 style="font-family:var(--font-display);font-size:1.2rem;font-weight:700;color:var(--color-blue-dark);line-height:1.3;">Gestor NR-01 — Liderança, Estratégia e Cultura de Segurança</h3>
-            <p style="font-size:var(--text-sm);color:var(--color-gray-600);line-height:1.65;flex:1;">
-              Formação de 60h para estruturar a NR-01 com diagnóstico psicossocial, PGR e cultura de segurança. Certificação universitária MEC.
-            </p>
-            <a href="https://gestornr01.com.br/cursos/gestor-nr-01" class="btn btn-primary" style="align-self:flex-start;">
-              Conhecer o Gestor NR-01
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ── ARTIGOS DO BLOG ───────────────────────────────────── -->
-    <section class="section" id="blog" aria-labelledby="blog-heading">
-      <div class="container">
-        <header class="section-header centered" data-reveal>
-          <span class="section-label">Blog</span>
-          <h2 id="blog-heading" class="section-title">Artigos sobre saúde organizacional</h2>
-        </header>
-
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--space-5);margin-top:var(--space-8);">
-
-          <a href="./pages/blog/hse-it-5-coisas-que-voce-precisa-saber-sobre-o-hse-it.html"
-             style="display:flex;flex-direction:column;gap:var(--space-3);padding:var(--space-6);border:1.5px solid var(--color-gray-200);border-radius:var(--radius-lg);text-decoration:none;background:var(--color-white);transition:box-shadow var(--transition),transform var(--transition);"
-             onmouseover="this.style.boxShadow='var(--shadow-md)';this.style.transform='translateY(-2px)'"
-             onmouseout="this.style.boxShadow='none';this.style.transform=''"
-             data-reveal data-reveal-delay="1">
-            <span class="badge badge-blue" style="align-self:flex-start;">HSE-IT</span>
-            <h3 style="font-size:var(--text-base);font-weight:700;color:var(--color-blue-dark);line-height:1.4;">HSE-IT: 5 coisas que você precisa saber sobre o HSE-IT</h3>
-            <p style="font-size:var(--text-sm);color:var(--color-gray-500);line-height:1.6;flex:1;">Descubra o que é o HSE-IT, o que ele mede e como ajuda sua empresa a reduzir riscos psicossociais e atender à NR-01.</p>
-            <span style="font-size:var(--text-sm);font-weight:600;color:var(--color-blue);display:flex;align-items:center;gap:4px;">
-              Ler artigo
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-          </a>
-
-          <a href="./pages/blog/por-que-a-nr-1-e-estrategica-para-o-rh-da-sua-empresa.html"
-             style="display:flex;flex-direction:column;gap:var(--space-3);padding:var(--space-6);border:1.5px solid var(--color-gray-200);border-radius:var(--radius-lg);text-decoration:none;background:var(--color-white);transition:box-shadow var(--transition),transform var(--transition);"
-             onmouseover="this.style.boxShadow='var(--shadow-md)';this.style.transform='translateY(-2px)'"
-             onmouseout="this.style.boxShadow='none';this.style.transform=''"
-             data-reveal data-reveal-delay="2">
-            <span class="badge badge-blue" style="align-self:flex-start;">NR-01</span>
-            <h3 style="font-size:var(--text-base);font-weight:700;color:var(--color-blue-dark);line-height:1.4;">Por que a NR-1 é essencial para o RH e não só para segurança do trabalho</h3>
-            <p style="font-size:var(--text-sm);color:var(--color-gray-500);line-height:1.6;flex:1;">A NR-1 vai muito além da segurança: ela é um pilar estratégico para o RH que quer atuar com dados e conformidade.</p>
-            <span style="font-size:var(--text-sm);font-weight:600;color:var(--color-blue);display:flex;align-items:center;gap:4px;">
-              Ler artigo
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-          </a>
-
-          <a href="./pages/blog/cvat-como-ferramenta-para-o-desenvolvimento-de-liderancas.html"
-             style="display:flex;flex-direction:column;gap:var(--space-3);padding:var(--space-6);border:1.5px solid var(--color-gray-200);border-radius:var(--radius-lg);text-decoration:none;background:var(--color-white);transition:box-shadow var(--transition),transform var(--transition);"
-             onmouseover="this.style.boxShadow='var(--shadow-md)';this.style.transform='translateY(-2px)'"
-             onmouseout="this.style.boxShadow='none';this.style.transform=''"
-             data-reveal data-reveal-delay="3">
-            <span class="badge badge-green" style="align-self:flex-start;">CVAT</span>
-            <h3 style="font-size:var(--text-base);font-weight:700;color:var(--color-blue-dark);line-height:1.4;">CVAT como Ferramenta para o Desenvolvimento de Lideranças</h3>
-            <p style="font-size:var(--text-sm);color:var(--color-gray-500);line-height:1.6;flex:1;">Como profissionais de RH, consultores e gestores usam o CVAT para identificar e desenvolver potenciais de liderança com base em dados.</p>
-            <span style="font-size:var(--text-sm);font-weight:600;color:var(--color-blue);display:flex;align-items:center;gap:4px;">
-              Ler artigo
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-          </a>
-
-          <a href="./pages/blog/turnover-organizacional.html"
-             style="display:flex;flex-direction:column;gap:var(--space-3);padding:var(--space-6);border:1.5px solid var(--color-gray-200);border-radius:var(--radius-lg);text-decoration:none;background:var(--color-white);transition:box-shadow var(--transition),transform var(--transition);"
-             onmouseover="this.style.boxShadow='var(--shadow-md)';this.style.transform='translateY(-2px)'"
-             onmouseout="this.style.boxShadow='none';this.style.transform=''"
-             data-reveal data-reveal-delay="4">
-            <span class="badge badge-coral" style="align-self:flex-start;">RH</span>
-            <h3 style="font-size:var(--text-base);font-weight:700;color:var(--color-blue-dark);line-height:1.4;">Turnover organizacional: O que é e quais os tipos?</h3>
-            <p style="font-size:var(--text-sm);color:var(--color-gray-500);line-height:1.6;flex:1;">Rotatividade é um indicador diretamente relacionado à eficiência operacional. Entenda como identificar, classificar e reduzir o turnover.</p>
-            <span style="font-size:var(--text-sm);font-weight:600;color:var(--color-blue);display:flex;align-items:center;gap:4px;">
-              Ler artigo
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-          </a>
-
-        </div>
-
-        <div style="text-align:center;margin-top:var(--space-8);" data-reveal>
-          <a href="./pages/blog/index.html" class="btn btn-secondary">
-            Ver todos os artigos
-            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ── DEPOIMENTOS ───────────────────────────────────────── -->
-    <section class="testimonials-section section bg-blue-light" id="depoimentos" aria-labelledby="testimonials-heading">
-      <div class="container">
-        <header class="section-header centered" data-reveal>
-          <span class="section-label">Depoimentos</span>
-          <h2 id="testimonials-heading" class="section-title">O que nossos clientes dizem</h2>
-        </header>
-
-        <div class="testimonials-grid">
-
-          <blockquote class="testimonial-card" data-reveal data-reveal-delay="1">
-            <div class="testimonial-stars" aria-label="5 estrelas">★★★★★</div>
-            <p class="testimonial-text">
-              "Eu atuo como Orientador e Coach de Carreira e Vocacional há 7 anos e desde o início tenho utilizado os relatórios do C-VAT. Eu os considero como um diferencial no atendimento que ofereço pois o resultado sempre é assertivo e contribui muito para o processo. Outro ponto muito importante é o quanto os clientes se identificam e gostam do resultado."
-            </p>
-            <footer class="testimonial-author">
-              <img
-                src="/assets/img/marcos_souza.webp"
-                alt="Marcos Souza"
-                class="testimonial-photo"
-                width="48" height="48"
-                loading="lazy"
-              />
-              <div>
-                <cite class="testimonial-name">Marcos Souza</cite>
-                <span class="testimonial-role">Master Coach de Carreira</span>
-              </div>
-            </footer>
-          </blockquote>
-
-          <blockquote class="testimonial-card" data-reveal data-reveal-delay="2">
-            <div class="testimonial-stars" aria-label="5 estrelas">★★★★★</div>
-            <p class="testimonial-text">
-              "O CVAT traz uma clareza absurda nos padrões negativos que preciso considerar das pessoas para funções específicas, e também nos padrões positivos que as pessoas ignoram e posso usar ao meu favor. Mudou meus relacionamentos porque entendo o outro e consigo ter clareza de como ter uma relação harmoniosa."
-            </p>
-            <footer class="testimonial-author">
-              <img
-                src="/assets/img/gleycianne_gomes.webp"
-                alt="Gleycianne Gomes"
-                class="testimonial-photo"
-                width="48" height="48"
-                loading="lazy"
-              />
-              <div>
-                <cite class="testimonial-name">Gleycianne Gomes</cite>
-                <span class="testimonial-role">Empresária e Consultora de Negócios</span>
-              </div>
-            </footer>
-          </blockquote>
-
-          <blockquote class="testimonial-card" data-reveal data-reveal-delay="3">
-            <div class="testimonial-stars" aria-label="5 estrelas">★★★★★</div>
-            <p class="testimonial-text">
-              "O CVAT é uma ferramenta poderosa que me ajuda nas minhas consultorias para Executivos e Empreendedores, pois tenho clareza e foco para direcioná-los em seus desafios proporcionando um caminho mais seguro para atingir suas metas e objetivos de carreira. Sem dúvida é uma ferramenta indispensável para todos os profissionais de desenvolvimento pessoal e profissional."
-            </p>
-            <footer class="testimonial-author">
-              <img
-                src="/assets/img/magno_nascimento.webp"
-                alt="Magno Nascimento"
-                class="testimonial-photo"
-                width="48" height="48"
-                loading="lazy"
-              />
-              <div>
-                <cite class="testimonial-name">Magno Nascimento</cite>
-                <span class="testimonial-role">Terapeuta e Mentor</span>
-              </div>
-            </footer>
-          </blockquote>
-
-          <blockquote class="testimonial-card" data-reveal data-reveal-delay="1">
-            <div class="testimonial-stars" aria-label="5 estrelas">★★★★★</div>
-            <p class="testimonial-text">
-              "O CVAT é um excelente recurso para ajudar a diagnosticar o comportamento subjetivo da mente humana."
-            </p>
-            <footer class="testimonial-author">
-              <img
-                src="/assets/img/abel_ramos.webp"
-                alt="Abel Ramos"
-                class="testimonial-photo"
-                width="48" height="48"
-                loading="lazy"
-              />
-              <div>
-                <cite class="testimonial-name">Abel Ramos</cite>
-                <span class="testimonial-role">Mentor Comportamental e Master Practitioner de PNL</span>
-              </div>
-            </footer>
-          </blockquote>
-
-          <blockquote class="testimonial-card" data-reveal data-reveal-delay="2">
-            <div class="testimonial-stars" aria-label="5 estrelas">★★★★★</div>
-            <p class="testimonial-text">
-              "Integrar o C-VAT em todos os subsistemas da Área de Gestão de Pessoas e na minha prática clínica foi a decisão mais poderosa e estratégica da minha trajetória. Os resultados foram surpreendentes e verdadeiramente transformadores tanto na minha vida pessoal quanto profissional, pois impulsionaram a minha carreira e me fortaleceram como pessoa."
-            </p>
-            <footer class="testimonial-author">
-              <img
-                src="/assets/img/lilian_polli.webp"
-                alt="Lilian Polli"
-                class="testimonial-photo"
-                width="48" height="48"
-                loading="lazy"
-              />
-              <div>
-                <cite class="testimonial-name">Lilian Polli</cite>
-                <span class="testimonial-role">Especialista em Gestão de Pessoas e Psicanálise Clínica</span>
-              </div>
-            </footer>
-          </blockquote>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ── REDES SOCIAIS ─────────────────────────────────────── -->
-    <section class="section" aria-labelledby="social-heading">
-      <div class="container" style="text-align:center;">
-        <header class="section-header centered" data-reveal>
-          <span class="section-label">Siga a CVAT Brasil</span>
-          <h2 id="social-heading" class="section-title">Conteúdo sobre saúde organizacional</h2>
-          <p class="section-desc">Acompanhe dicas, artigos e novidades sobre riscos psicossociais, liderança e NR-01.</p>
-        </header>
-
-        <div style="display:flex;align-items:center;justify-content:center;gap:var(--space-6);flex-wrap:wrap;margin-top:var(--space-8);" data-reveal>
-
-          <a href="https://youtube.com/@cvatbrasil"
-             target="_blank" rel="noopener noreferrer"
-             style="display:flex;flex-direction:column;align-items:center;gap:var(--space-3);padding:var(--space-6) var(--space-8);border:1.5px solid var(--color-gray-200);border-radius:var(--radius-lg);text-decoration:none;background:var(--color-white);transition:box-shadow var(--transition),transform var(--transition);min-width:160px;"
-             onmouseover="this.style.boxShadow='var(--shadow-md)';this.style.transform='translateY(-2px)'"
-             onmouseout="this.style.boxShadow='none';this.style.transform=''">
-            <svg width="36" height="36" viewBox="0 0 24 24" fill="#FF0000" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-            <span style="font-weight:600;color:var(--color-blue-dark);font-size:var(--text-sm);">YouTube</span>
-            <span style="font-size:var(--text-xs);color:var(--color-gray-500);">@cvatbrasil</span>
-          </a>
-
-          <a href="https://www.instagram.com/cvat.brasil"
-             target="_blank" rel="noopener noreferrer"
-             style="display:flex;flex-direction:column;align-items:center;gap:var(--space-3);padding:var(--space-6) var(--space-8);border:1.5px solid var(--color-gray-200);border-radius:var(--radius-lg);text-decoration:none;background:var(--color-white);transition:box-shadow var(--transition),transform var(--transition);min-width:160px;"
-             onmouseover="this.style.boxShadow='var(--shadow-md)';this.style.transform='translateY(-2px)'"
-             onmouseout="this.style.boxShadow='none';this.style.transform=''">
-            <svg width="36" height="36" viewBox="0 0 24 24" fill="url(#ig-gradient)" aria-hidden="true">
-              <defs>
-                <linearGradient id="ig-gradient" x1="0%" y1="100%" x2="100%" y2="0%">
-                  <stop offset="0%" stop-color="#f09433"/>
-                  <stop offset="25%" stop-color="#e6683c"/>
-                  <stop offset="50%" stop-color="#dc2743"/>
-                  <stop offset="75%" stop-color="#cc2366"/>
-                  <stop offset="100%" stop-color="#bc1888"/>
-                </linearGradient>
-              </defs>
-              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
-            </svg>
-            <span style="font-weight:600;color:var(--color-blue-dark);font-size:var(--text-sm);">Instagram</span>
-            <span style="font-size:var(--text-xs);color:var(--color-gray-500);">@cvatbrasil</span>
-          </a>
-
-          <a href="https://linkedin.com/company/cvatbrasil"
-             target="_blank" rel="noopener noreferrer"
-             style="display:flex;flex-direction:column;align-items:center;gap:var(--space-3);padding:var(--space-6) var(--space-8);border:1.5px solid var(--color-gray-200);border-radius:var(--radius-lg);text-decoration:none;background:var(--color-white);transition:box-shadow var(--transition),transform var(--transition);min-width:160px;"
-             onmouseover="this.style.boxShadow='var(--shadow-md)';this.style.transform='translateY(-2px)'"
-             onmouseout="this.style.boxShadow='none';this.style.transform=''">
-            <svg width="36" height="36" viewBox="0 0 24 24" fill="#0A66C2" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-            <span style="font-weight:600;color:var(--color-blue-dark);font-size:var(--text-sm);">LinkedIn</span>
-            <span style="font-size:var(--text-xs);color:var(--color-gray-500);">CVAT Brasil</span>
-          </a>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ── FALE CONOSCO ──────────────────────────────────────── -->
-    <section class="cta-section" aria-labelledby="contact-heading">
-      <div class="container">
-        <div class="cta-inner" data-reveal>
-          <div class="cta-text">
-            <span class="section-label" style="color: rgba(255,255,255,.7)">Fale Conosco</span>
-            <h2 id="contact-heading" class="cta-title">
-              Pronto para tomar decisões<br />baseadas em dados reais?
-            </h2>
-            <p class="cta-desc">
-              Entre em contato e descubra como o CVAT Brasil pode ajudar sua empresa com diagnósticos de clima, riscos psicossociais e conformidade NR-01.
-            </p>
-          </div>
-          <div class="cta-actions">
-            <a href="./pages/contato.html" class="btn btn-coral btn-lg">
-              Falar com especialista
-            </a>
-            <a href="https://api.whatsapp.com/send/?phone=5511982878486&text=Ol%C3%A1%2C+vim+do+site+da+CVAT+Brasil+e+gostaria+de+saber+mais+sobre+os+treinamentos.&type=phone_number&app_absent=0"
-               class="btn btn-ghost btn-lg"
-               target="_blank" rel="noopener noreferrer">
-              WhatsApp
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- Footer (injetado via fetch) -->
-  <div id="footer-placeholder"></div>
-
-  <!-- JS -->
-  <script src="./assets/js/main.js" defer></script>
-  <script src="./assets/js/forms.js" defer></script>
+  <!-- Meta Pixel — Pixel Oficial C-VAT BRASIL (único pixel do site; PageView uma vez) -->
+  <script>
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+  document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1999461314138324');
+  fbq('track', 'PageView');
+  </script>
 
   <style>
-    /* Faixa de anúncio */
-    .announcement-bar {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: var(--space-3);
-      padding: var(--space-2) var(--space-4);
-      background-color: var(--color-blue-dark);
-      color: var(--color-white);
-      font-size: var(--text-xs);
-      font-weight: 600;
-      letter-spacing: .04em;
-      text-transform: uppercase;
-    }
-    .announcement-sep {
-      opacity: .5;
+    :root { --navy: var(--color-blue, #011633); --navy-2: #0b2a55; --coral: var(--color-coral, #E05C2A); --coral-soft: #FF9A76; --g900:#111827; --g700:#374151; --g600:#4b5563; --g500:#6b7280; --g200:#e5e7eb; --g50:#f9fafb; }
+    .wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    .narrow { max-width: 720px; margin: 0 auto; }
+    .center { text-align: center; }
+    .sec { padding: 56px 0; }
+    .sec--alt { background: var(--g50); }
+    .eyebrow { display: block; font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--coral); margin-bottom: 10px; }
+    .sec h2 { font-size: clamp(1.5rem, 4.2vw, 2.25rem); line-height: 1.2; margin-bottom: 16px; }
+    .lead { font-size: 1.05rem; line-height: 1.75; color: var(--g600); }
+    .cta { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 14px 28px; border-radius: 12px; background: var(--coral); color: #fff; font-family: var(--font-display, 'Sora', sans-serif); font-weight: 700; font-size: 1.05rem; text-decoration: none; transition: background .18s, box-shadow .18s; }
+    .cta:hover, .cta:focus-visible { background: #c94d1f; box-shadow: 0 6px 20px rgba(224,92,42,.35); }
+    .cta:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+    .link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
+    /* Topo */
+    .hero { background: radial-gradient(120% 80% at 100% 0, var(--navy-2) 0, var(--navy) 60%); color: #fff; padding: 40px 0 48px; }
+    .hero-grid { display: grid; gap: 32px; align-items: center; }
+    .hero h1 { color: #fff; font-size: clamp(1.9rem, 6vw, 3rem); line-height: 1.15; letter-spacing: -.01em; }
+    .hero h1 .k { display: block; font-family: var(--font-body, 'Inter', sans-serif); font-size: .78rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--coral-soft); margin-bottom: 12px; }
+    .hero h1 em { font-style: normal; color: var(--coral-soft); }
+    .hero-sub { margin-top: 16px; font-size: 1.05rem; line-height: 1.6; color: rgba(255,255,255,.84); max-width: 560px; }
+    .hero .cta { margin-top: 24px; width: 100%; }
+    .hero .link { color: #fff; margin-top: 6px; }
+    .hero-acoes { display: flex; flex-direction: column; align-items: center; }
+    .prova { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.16); border-radius: 18px; padding: 22px; }
+    .prova ul { list-style: none; display: grid; gap: 14px; }
+    .prova li { display: grid; grid-template-columns: 44px 1fr; gap: 12px; align-items: center; font-size: .92rem; line-height: 1.45; color: rgba(255,255,255,.86); }
+    .prova li b { color: #fff; display: block; }
+    .prova .ic { width: 44px; height: 44px; border-radius: 12px; background: rgba(255,255,255,.1); display: flex; align-items: center; justify-content: center; font-family: var(--font-display, 'Sora', sans-serif); font-weight: 700; color: var(--coral-soft); font-size: .8rem; }
+    @media (min-width: 960px) {
+      .hero { padding: 72px 0 80px; }
+      .hero-grid { grid-template-columns: 1.15fr .85fr; gap: 56px; }
+      .hero .cta { width: auto; }
+      .hero-acoes { flex-direction: row; gap: 20px; }
+      .hero .link { margin-top: 24px; }
     }
 
-    /* ── Faixa de anúncio: link ── */
-    .announcement-link { color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 10px; }
-    .announcement-link:hover { text-decoration: underline; }
-    .announcement-new { background: #FF7752; color: #fff; padding: 2px 8px; border-radius: 999px; font-size: .65rem; letter-spacing: .08em; }
+    /* O CVAT */
+    .dims { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 24px; }
+    .dim { background: #fff; border: 1px solid var(--g200); border-radius: 12px; padding: 16px; }
+    .dim strong { display: block; font-family: var(--font-display, 'Sora', sans-serif); color: var(--g900); margin-bottom: 4px; }
+    .dim span { font-size: .86rem; line-height: 1.5; color: var(--g600); }
+    .pessoas { display: grid; gap: 16px; margin-top: 32px; }
+    .pessoa { display: flex; gap: 16px; align-items: center; background: #fff; border: 1px solid var(--g200); border-top: 4px solid var(--coral); border-radius: 16px; padding: 20px; }
+    .pessoa img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+    .pessoa h3 { font-size: 1.02rem; }
+    .pessoa p { font-size: .88rem; line-height: 1.55; color: var(--g600); margin-top: 4px; }
+    @media (min-width: 860px) { .cvat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; } .dims { grid-template-columns: repeat(2, 1fr); } }
+    .clientes { margin-top: 48px; text-align: center; }
+    .clientes p { font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--g500); margin-bottom: 16px; }
+    .clientes ul { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; max-width: 760px; margin: 0 auto; }
+    .clientes li { background: #fff; border: 1px solid var(--g200); border-radius: 10px; display: flex; align-items: center; justify-content: center; padding: 12px; min-height: 72px; }
+    .clientes img { max-height: 44px; width: auto; }
+    @media (min-width: 760px) { .clientes ul { grid-template-columns: repeat(6, 1fr); } }
 
-    /* ── Hero: pílula MBA (fundo escuro) ── */
-    .hero-mba-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: nowrap;
-      align-self: flex-start;
-      width: fit-content;
-      max-width: 100%;
-      margin-bottom: var(--space-6, 24px);
-      padding: 5px 14px 5px 5px;
-      border-radius: 999px;
-      background: rgba(255,255,255,.08);
-      border: 1px solid rgba(255,255,255,.18);
-      color: #fff;
-      font-size: .85rem;
-      font-weight: 600;
-      line-height: 1;
-      text-decoration: none;
-      transition: background .2s, border-color .2s;
-    }
-    .hero-mba-pill:hover { background: rgba(255,255,255,.14); border-color: rgba(255,119,82,.6); }
-    .hero-mba-pill-tag { flex-shrink: 0; background: #FF7752; color: #fff; font-size: .66rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 6px 10px; border-radius: 999px; }
-    .hero-mba-pill-text { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
-    .hero-mba-pill-arrow { flex-shrink: 0; color: #FF7752; transition: transform .2s; }
-    .hero-mba-pill:hover .hero-mba-pill-arrow { transform: translateX(3px); }
-    @media (max-width: 480px) { .hero-mba-pill { font-size: .78rem; } }
+    /* Formações */
+    .cursos { display: grid; gap: 16px; margin-top: 32px; }
+    .curso { border-radius: 20px; padding: 28px 24px; display: flex; flex-direction: column; }
+    .curso .tag { align-self: flex-start; font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: 5px 12px; border-radius: 999px; }
+    .curso h3 { font-size: 1.4rem; margin: 14px 0 10px; line-height: 1.25; }
+    .curso p { font-size: .96rem; line-height: 1.65; }
+    .curso ul { list-style: none; margin: 16px 0 0; display: grid; gap: 8px; flex: 1; }
+    .curso li { font-size: .92rem; padding-left: 22px; position: relative; }
+    .curso li::before { content: '✓'; position: absolute; left: 0; font-weight: 700; color: var(--coral); }
+    .curso .cta, .curso .link { margin-top: 22px; align-self: flex-start; }
+    .curso--mba { background: var(--navy); color: #fff; }
+    .curso--mba .tag { background: var(--coral); color: #fff; }
+    .curso--mba h3 { color: #fff; }
+    .curso--mba p, .curso--mba li { color: rgba(255,255,255,.84); }
+    .curso--mba li::before { color: var(--coral-soft); }
+    .curso--ap { background: #fff; border: 1px solid var(--g200); color: var(--g700); }
+    .curso--ap .tag { background: var(--color-blue-light, #e8edf5); color: var(--navy); }
+    .curso--ap .link { color: var(--navy); }
+    @media (min-width: 900px) { .cursos { grid-template-columns: 1.35fr 1fr; } }
 
-    /* ── Seção MBA em destaque ── */
-    .mba-home { padding: var(--space-16, 64px) 0; background: var(--color-white); }
-    .mba-home-inner { display: grid; grid-template-columns: 1.5fr 1fr; gap: var(--space-10, 40px); background: var(--color-blue-dark, #011633); border-radius: 24px; padding: var(--space-12, 48px); color: #fff; position: relative; overflow: hidden; }
-    .mba-home-inner::after { content: ''; position: absolute; right: -120px; top: -120px; width: 320px; height: 320px; border-radius: 50%; background: radial-gradient(circle, rgba(255,119,82,.35), transparent 70%); pointer-events: none; }
-    .mba-home-label { display: block; font-size: .7rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #FF7752; margin-bottom: var(--space-3); }
-    .mba-home-title { font-family: var(--font-display, 'Sora'), sans-serif; font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 700; line-height: 1.2; color: #fff; margin: 0 0 var(--space-4); }
-    .mba-home-desc { font-size: 1rem; line-height: 1.75; color: rgba(255,255,255,.8); margin: 0 0 var(--space-5); max-width: 560px; }
-    .mba-home-facts { list-style: none; padding: 0; margin: 0 0 var(--space-6); display: flex; flex-wrap: wrap; gap: 8px; }
-    .mba-home-facts li { font-size: .78rem; font-weight: 600; padding: 6px 14px; border-radius: 999px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.18); }
-    .mba-home-steps { list-style: none; counter-reset: s; padding: 0; margin: 0 0 var(--space-8); display: grid; grid-template-columns: 1fr 1fr; gap: 10px 24px; }
-    .mba-home-steps li { counter-increment: s; display: flex; align-items: center; gap: 10px; font-size: .9rem; color: rgba(255,255,255,.88); }
-    .mba-home-steps li::before { content: counter(s, decimal-leading-zero); font-family: var(--font-display, 'Sora'), sans-serif; font-weight: 700; font-size: .78rem; color: #FF7752; }
-    .mba-home-ctas { display: flex; flex-wrap: wrap; gap: 12px; }
-    .mba-home-ghost { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.22); color: #fff; }
-    .mba-home-note { font-size: .78rem; color: rgba(255,255,255,.55); margin: var(--space-4) 0 0; }
-    .mba-home-aside { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 16px; padding: var(--space-6); align-self: center; position: relative; z-index: 1; }
-    .mba-home-aside-tag { font-size: .68rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: rgba(255,255,255,.55); margin: 0 0 var(--space-4); }
-    .mba-home-prof { padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.1); }
-    .mba-home-prof strong { display: block; font-size: .95rem; color: #fff; }
-    .mba-home-prof span { font-size: .8rem; color: rgba(255,255,255,.6); }
-    .mba-home-quote { font-family: var(--font-display, 'Sora'), sans-serif; font-size: .95rem; font-weight: 600; line-height: 1.5; color: #FF7752; margin: var(--space-5) 0 0; }
-    @media (max-width: 900px) { .mba-home-inner { grid-template-columns: 1fr; padding: var(--space-8, 32px) var(--space-6, 24px); } }
-    @media (max-width: 560px) { .mba-home-steps { grid-template-columns: 1fr; } }
+    /* Empresas */
+    .empresas { display: grid; gap: 20px; align-items: center; background: #fff; border: 1px solid var(--g200); border-radius: 20px; padding: 28px 24px; }
+    .empresas h2 { margin-bottom: 8px; }
+    .empresas .acoes { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+    .empresas .link { color: var(--navy); }
+    @media (min-width: 900px) { .empresas { grid-template-columns: 1.4fr 1fr; padding: 36px; } }
   </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Ir para o conteúdo principal</a>
+  <div id="header-placeholder"></div>
 
+  <main id="main-content">
+
+    <!-- 1. TOPO -->
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="wrap hero-grid">
+        <div>
+          <h1 id="hero-titulo"><span class="k">CVAT Brasil</span>Desenvolva pessoas. <em>Transforme negócios.</em></h1>
+          <p class="hero-sub">Diagnóstico de valores pessoais e cultura organizacional com o CVAT, criado na Universidade de Cornell, e formação de consultores em gestão de pessoas.</p>
+          <div class="hero-acoes">
+            <a class="cta" href="./pages/treinamentos/mba-consultoria-empresarial.html">Conheça o MBA</a>
+            <a class="link" href="#formacoes">Ver as formações</a>
+          </div>
+        </div>
+        <aside class="prova" aria-label="Por que a CVAT Brasil">
+          <ul>
+            <li><span class="ic">1980</span><span><b>Criado em Cornell</b>Desenvolvido pelo Prof. Reed Elliot Nelson no doutorado em Comportamento Organizacional</span></li>
+            <li><span class="ic">4×16</span><span><b>4 dimensões, 16 subdimensões</b>Valores pessoais e cultura organizacional lidos com o mesmo instrumento</span></li>
+            <li><span class="ic">MEC</span><span><b>Formações universitárias</b>Pós-graduação e extensão com a Anhanguera, instituição reconhecida pelo MEC</span></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. O CVAT E QUEM ESTÁ POR TRÁS -->
+    <section class="sec" aria-labelledby="cvat-titulo">
+      <div class="wrap cvat-grid">
+        <div>
+          <span class="eyebrow">O método</span>
+          <h2 id="cvat-titulo">O CVAT lê o que move as pessoas e a cultura da empresa</h2>
+          <p class="lead">O CVAT (Culture and Value Analysis Tool) analisa valores pessoais e cultura organizacional. Com ele, consultores, RHs e gestores decidem sobre contratação, liderança, equipes e cultura com base em diagnóstico, e não em impressão.</p>
+          <div class="dims">
+            <div class="dim"><strong>Trabalho</strong><span>Como a pessoa se relaciona com tarefas e resultados</span></div>
+            <div class="dim"><strong>Relações pessoais</strong><span>Como se posiciona diante dos outros</span></div>
+            <div class="dim"><strong>Controle</strong><span>Como lida com regras, autoridade e autonomia</span></div>
+            <div class="dim"><strong>Pensamento</strong><span>Como decide e processa informação</span></div>
+          </div>
+        </div>
+        <div class="pessoas">
+          <article class="pessoa">
+            <img src="./assets/img/reed-nelson.webp" width="256" height="256" alt="Prof. Dr. Reed Elliot Nelson" loading="lazy" />
+            <div><h3>Prof. Dr. Reed Elliot Nelson</h3><p>Criador do CVAT. Professor Emérito da Universidade de Illinois (EUA).</p></div>
+          </article>
+          <article class="pessoa">
+            <img src="./assets/img/clovis-soler.webp" width="552" height="552" alt="Prof. Dr. Clovis Soler" loading="lazy" />
+            <div><h3>Prof. Dr. Clovis Soler Gines Júnior</h3><p>Representante do CVAT no Brasil. Doutor em Administração, com mais de 25 anos em desenvolvimento organizacional.</p></div>
+          </article>
+          <article class="pessoa">
+            <img src="./assets/img/max-gines.webp" width="256" height="256" alt="Profa. Max Gines" loading="lazy" />
+            <div><h3>Profa. Max Gines</h3><p>Master Trainer da ferramenta CVAT, responsável pela formação de profissionais no método.</p></div>
+          </article>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="clientes">
+          <p>Empresas que aplicam nossas metodologias há anos</p>
+          <ul>
+            <li><img src="/assets/clientes/braspress.webp" alt="Braspress" width="160" height="60" loading="lazy" /></li>
+            <li><img src="/assets/clientes/sebrae.webp" alt="Sebrae" width="160" height="60" loading="lazy" /></li>
+            <li><img src="/assets/clientes/moscamed.webp" alt="Moscamed" width="160" height="60" loading="lazy" /></li>
+            <li><img src="/assets/clientes/colombo.webp" alt="Usina Colombo" width="160" height="60" loading="lazy" /></li>
+            <li><img src="/assets/clientes/irko.png" alt="IRKO" width="160" height="60" loading="lazy" /></li>
+            <li><img src="/assets/clientes/fast_tennis_logo.webp" alt="Fast Tennis" width="160" height="60" loading="lazy" /></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FORMAÇÕES (só as duas à venda) -->
+    <section class="sec sec--alt" id="formacoes" aria-labelledby="formacoes-titulo">
+      <div class="wrap">
+        <div class="narrow center">
+          <span class="eyebrow">Formações</span>
+          <h2 id="formacoes-titulo">Aprenda a aplicar o CVAT com certificação universitária</h2>
+        </div>
+        <div class="cursos">
+          <article class="curso curso--mba">
+            <span class="tag">Turma 2027</span>
+            <h3>MBA em Consultoria Empresarial e DHO com ênfase na metodologia CVAT</h3>
+            <p>Torne-se consultor em gestão de pessoas, com base para atuar em cultura, liderança, riscos psicossociais e NR-1, equipes e vendas.</p>
+            <ul>
+              <li>Pós-graduação lato sensu com a Anhanguera</li>
+              <li>360 horas, 9 disciplinas, 100% online com encontros ao vivo</li>
+              <li>Aulas com o criador do CVAT</li>
+            </ul>
+            <a class="cta" href="./pages/treinamentos/mba-consultoria-empresarial.html">Conheça o MBA</a>
+          </article>
+          <article class="curso curso--ap">
+            <span class="tag">Extensão universitária</span>
+            <h3>CVAT Aplicado ao Desenvolvimento Pessoal e Profissional</h3>
+            <p>Aprenda a aplicar, interpretar e devolver resultados do CVAT em contratação, coaching, carreira e formação de equipes.</p>
+            <ul>
+              <li>60 horas, com certificado de extensão</li>
+              <li>Acesso à Plataforma CVAT</li>
+              <li>Encontros com o mentor</li>
+            </ul>
+            <a class="link" href="./pages/treinamentos/cvat-aplicado.html">Conheça a formação CVAT Aplicado</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PARA EMPRESAS -->
+    <section class="sec" aria-labelledby="empresas-titulo">
+      <div class="wrap">
+        <div class="empresas">
+          <div>
+            <h2 id="empresas-titulo">Quer aplicar o CVAT na sua empresa?</h2>
+            <p class="lead">Fale com a equipe para entender como o diagnóstico de valores e cultura pode apoiar contratação, liderança e desenvolvimento das suas equipes.</p>
+          </div>
+          <div class="acoes">
+            <a class="link" href="./pages/diagnostico.html">Solicitar diagnóstico</a>
+            <a class="link" href="./pages/contato.html">Falar com um especialista</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="./assets/js/main.js" defer></script>
 </body>
 </html>
