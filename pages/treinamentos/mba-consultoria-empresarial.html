@@ -250,7 +250,7 @@
     .prof .papel { display: block; margin: 4px 0 12px; font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--coral); }
     .prof p { font-size: .92rem; line-height: 1.7; color: var(--g600); }
     .prof-top { display: flex; gap: 14px; align-items: center; }
-    .prof-top img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; }
+    .prof-top img { width: 72px; height: 72px; flex-shrink: 0; border-radius: 50%; object-fit: cover; }
     .profs-mais { display: grid; gap: 10px; margin-top: 16px; }
     .profs-mais div { background: #fff; border: 1px solid var(--g200); border-radius: 12px; padding: 14px 16px; font-size: .86rem; color: var(--g600); }
     .profs-mais strong { display: block; color: var(--g900); }
@@ -562,13 +562,17 @@
             <p>Doutor em Administração, com mais de 25 anos em desenvolvimento organizacional, cultura, liderança e riscos psicossociais. Sua tese de doutorado investigou a relação entre valores pessoais e desempenho em vendas. Aplica o CVAT em empresas de todos os portes, da startup à maior transportadora do país.</p>
           </article>
           <article class="prof">
-            <h3>Prof. Dr. Reed Elliot Nelson</h3>
-            <span class="papel">Criador do CVAT</span>
+            <div class="prof-top">
+              <img src="../../assets/img/reed-nelson.webp" width="256" height="256" alt="Prof. Dr. Reed Elliot Nelson" loading="lazy" />
+              <div><h3>Prof. Dr. Reed Elliot Nelson</h3><span class="papel">Criador do CVAT</span></div>
+            </div>
             <p>Desenvolveu o CVAT na década de 1980, durante o doutorado em Comportamento Organizacional na Universidade de Cornell. Leciona nas disciplinas de Liderança, Cultura organizacional e riscos psicossociais e Consultoria empresarial.</p>
           </article>
           <article class="prof">
-            <h3>Max Gines</h3>
-            <span class="papel">Master Trainer da ferramenta CVAT</span>
+            <div class="prof-top">
+              <img src="../../assets/img/max-gines.webp" width="256" height="256" alt="Max Gines" loading="lazy" />
+              <div><h3>Max Gines</h3><span class="papel">Master Trainer da ferramenta CVAT</span></div>
+            </div>
             <p>Responsável pela formação de profissionais no uso do CVAT. Atende empresários e altos executivos e participou de diversos projetos de carreira e desenvolvimento humano. Formada em Administração, com MBA em Gestão de Pessoas, é psicanalista e está concluindo a graduação em Psicologia. Leciona nas disciplinas de Perfil, Carreira e Vendas.</p>
           </article>
         </div>
