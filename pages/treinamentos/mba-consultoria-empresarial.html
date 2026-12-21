@@ -66,6 +66,10 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
+      { "@type": "Question", "name": "O MBA prepara para a avaliação de riscos psicossociais da NR-1?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Sim, é um dos focos da disciplina 07. Você aprende a conduzir o diagnóstico coletivo com o HSE-IT e o COPSOQ II, a aprofundá-lo na cultura com o CVAT e a transformar o resultado em plano de ação com metas e indicadores. A disciplina 06 dá a base de saúde e segurança do trabalho para conversar com a área de SST." } },
+      { "@type": "Question", "name": "Por que o curso fala em DHO?",
+        "acceptedAnswer": { "@type": "Answer", "text": "DHO é desenvolvimento humano organizacional: o estágio em que a empresa deixa de ver as pessoas apenas como recurso e passa a desenvolvê-las alinhadas à estratégia. É onde o consultor em gestão de pessoas atua, e é a lógica que conduz todas as disciplinas." } },
       { "@type": "Question", "name": "Ainda não atuo como consultor. O MBA serve para mim?",
         "acceptedAnswer": { "@type": "Answer", "text": "Sim. O curso foi desenhado para quem quer construir essa frente, como consultor externo ou dentro do RH. A última disciplina trata da consultoria como negócio: proposta, precificação, contrato e captação de clientes." } },
       { "@type": "Question", "name": "Preciso já conhecer ou usar o CVAT?",
@@ -176,6 +180,62 @@
 
     /* Problema */
     .frase { font-family: var(--font-display, 'Sora', sans-serif); font-size: clamp(1.15rem, 3.4vw, 1.4rem); font-weight: 700; color: var(--navy); line-height: 1.45; margin-top: 28px; padding-left: 16px; border-left: 4px solid var(--coral); }
+
+    /* Por que DHO: escada DP → RH → DHO */
+    .escada { list-style: none; display: grid; gap: 12px; margin-top: 32px; }
+    .degrau { background: #fff; border: 1px solid var(--g200); border-radius: 16px; padding: 20px 22px; }
+    .degrau:nth-child(2) { margin-left: 8%; }
+    .degrau:nth-child(3) { margin-left: 16%; }
+    .degrau .nv { display: block; font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--g500); }
+    .degrau h3 { font-size: 1.25rem; margin: 4px 0 2px; }
+    .degrau .olhar { display: block; font-size: .9rem; font-weight: 600; color: var(--navy); margin-bottom: 8px; }
+    .degrau p { font-size: .9rem; line-height: 1.6; color: var(--g600); }
+    .degrau--dho { background: var(--navy); border-color: var(--navy); box-shadow: 0 14px 34px rgba(1,22,51,.22); }
+    .degrau--dho .nv { color: var(--coral-soft); }
+    .degrau--dho h3, .degrau--dho .olhar { color: #fff; }
+    .degrau--dho p { color: rgba(255,255,255,.82); }
+    .degrau--dho .aqui { display: inline-block; margin-top: 12px; font-size: .74rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #fff; background: var(--coral); padding: 5px 12px; border-radius: 999px; }
+    @media (min-width: 860px) {
+      .escada { grid-template-columns: repeat(3, 1fr); align-items: end; gap: 16px; }
+      .degrau, .degrau:nth-child(2), .degrau:nth-child(3) { margin-left: 0; }
+      .degrau:nth-child(1) { min-height: 220px; }
+      .degrau:nth-child(2) { min-height: 280px; }
+      .degrau:nth-child(3) { min-height: 340px; }
+    }
+
+    /* NR-1: obrigação × consultor e o caminho do diagnóstico */
+    .versus { display: grid; gap: 16px; margin-top: 32px; }
+    .versus > div { border-radius: 16px; padding: 22px; }
+    .versus h3 { font-size: 1.05rem; margin-bottom: 12px; }
+    .vs-obrig { background: var(--g50); border: 1px solid var(--g200); }
+    .vs-obrig .lista li::before { content: '–'; color: var(--g500); }
+    .vs-cons { background: #fff; border: 2px solid var(--coral); }
+    @media (min-width: 860px) { .versus { grid-template-columns: 1fr 1fr; } }
+    .fatores { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; padding: 0; list-style: none; }
+    .fatores li { font-size: .84rem; font-weight: 600; color: var(--navy); background: var(--color-blue-light, #e8edf5); border-radius: 999px; padding: 6px 12px; }
+    .caminho { list-style: none; display: grid; gap: 12px; margin-top: 28px; counter-reset: c; }
+    .caminho li { counter-increment: c; position: relative; background: #fff; border: 1px solid var(--g200); border-radius: 16px; padding: 20px 20px 20px 68px; }
+    .caminho li::before { content: counter(c); position: absolute; left: 20px; top: 20px; width: 34px; height: 34px; border-radius: 50%; background: var(--navy); color: #fff; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+    .caminho li:last-child::before { background: var(--coral); }
+    .caminho h3 { font-size: 1.02rem; margin-bottom: 6px; }
+    .caminho p { font-size: .9rem; line-height: 1.6; color: var(--g600); }
+    .caminho .inst { display: inline-block; margin-top: 10px; font-size: .74rem; font-weight: 700; letter-spacing: .04em; color: var(--coral); text-transform: uppercase; }
+    @media (min-width: 900px) { .caminho { grid-template-columns: repeat(3, 1fr); } }
+
+    /* Roda: o consultor no centro */
+    .roda { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 32px auto 8px; max-width: 520px; padding: 0; }
+    .roda li.roda-centro { flex-direction: column; grid-column: 1 / -1; order: -1; background: var(--navy); color: #fff; border-radius: 16px; padding: 18px; text-align: center; margin-bottom: 4px; }
+    .roda-centro strong { display: block; font-family: var(--font-display, 'Sora', sans-serif); font-size: 1.1rem; }
+    .roda-centro span { font-size: .82rem; color: rgba(255,255,255,.75); }
+    .roda li { display: flex; align-items: center; justify-content: center; text-align: center; min-height: 52px; padding: 8px 10px; border-radius: 12px; background: #fff; border: 1px solid var(--g200); font-size: .84rem; font-weight: 600; color: var(--g900); line-height: 1.3; }
+    .roda li.nr { border-color: var(--coral); color: #b4441b; }
+    @media (min-width: 720px) {
+      .roda { display: block; position: relative; width: min(100%, 620px); max-width: none; aspect-ratio: 1; container-type: inline-size; }
+      .roda::before { content: ''; position: absolute; inset: 13%; border: 2px dashed rgba(1,22,51,.18); border-radius: 50%; }
+      .roda li { position: absolute; left: 50%; top: 50%; width: 22cqw; min-height: 0; padding: 10px 8px; box-shadow: 0 6px 18px rgba(1,22,51,.08);
+        transform: translate(-50%, -50%) rotate(calc(var(--i) * 40deg)) translateY(-37cqw) rotate(calc(var(--i) * -40deg)); }
+      .roda li.roda-centro { position: absolute; padding: 0; min-height: 0; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 34cqw; font-size: 1rem; height: 34cqw; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; margin: 0; box-shadow: 0 16px 40px rgba(1,22,51,.3); }
+    }
 
     /* Áreas de atuação */
     .areas { display: grid; gap: 16px; margin-top: 32px; }
@@ -354,14 +414,115 @@
       </div>
     </section>
 
-    <!-- 3. ONDE VOCÊ PODE ATUAR -->
+    <!-- 3. POR QUE DHO -->
+    <section class="sec sec--alt" aria-labelledby="dho-titulo">
+      <div class="wrap">
+        <div class="narrow center">
+          <span class="eyebrow">Por que DHO</span>
+          <h2 id="dho-titulo">O consultor atua no terceiro degrau da gestão de pessoas</h2>
+          <p class="lead">DHO é desenvolvimento humano organizacional: o ponto em que a empresa deixa de ver as pessoas apenas como recurso e passa a desenvolvê-las alinhadas à estratégia. É nesse degrau que o consultor trabalha.</p>
+        </div>
+        <ol class="escada">
+          <li class="degrau">
+            <span class="nv">1º degrau</span>
+            <h3>DP</h3>
+            <span class="olhar">Administrar pessoas</span>
+            <p>Folha de pagamento, admissão, demissão, férias e obrigações trabalhistas. As pessoas aparecem como registro.</p>
+          </li>
+          <li class="degrau">
+            <span class="nv">2º degrau</span>
+            <h3>RH</h3>
+            <span class="olhar">Gerir pessoas como recurso</span>
+            <p>Recrutamento, seleção, treinamento e benefícios. As pessoas são um recurso a ser bem administrado, em processos que muitas vezes correm separados da estratégia.</p>
+          </li>
+          <li class="degrau degrau--dho">
+            <span class="nv">3º degrau</span>
+            <h3>DHO</h3>
+            <span class="olhar">Desenvolver pessoas com a estratégia</span>
+            <p>Perfil da alta direção, cultura, liderança, equipes e saúde psicossocial lidos em conjunto, com diagnóstico, para que as pessoas cresçam na direção do negócio.</p>
+            <span class="aqui">Aqui atua o consultor do MBA</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. NR-1 E RISCOS PSICOSSOCIAIS -->
+    <section class="sec" id="nr-1" aria-labelledby="nr1-titulo">
+      <div class="wrap">
+        <div class="narrow">
+          <span class="eyebrow">NR-1 e riscos psicossociais</span>
+          <h2 id="nr1-titulo">A NR-1 abriu a porta. O consultor enxerga a empresa inteira.</h2>
+          <p class="lead">Com a Portaria MTE nº 1.419/2024, os riscos psicossociais passaram a fazer parte do gerenciamento de riscos ocupacionais da NR-1. Toda empresa precisa identificar, avaliar e acompanhar esses riscos.</p>
+          <p class="lead">Muitas empresas tratam o tema como mais uma obrigação: aplicam um questionário, arquivam o resultado e seguem. Enquanto o risco psicossocial for tratado como um problema individual e isolado, o gestor deixa de ver o que ele revela: <strong>como as pessoas vivem a cultura, a liderança e a forma de gerir da empresa</strong>.</p>
+          <p class="lead">Veja os fatores que os instrumentos de avaliação psicossocial medem. Quase todos nascem da gestão:</p>
+          <ul class="fatores" aria-label="Fatores de risco psicossocial avaliados pelo HSE-IT">
+            <li>Demandas do trabalho</li><li>Controle sobre o trabalho</li><li>Apoio da chefia</li><li>Apoio dos colegas</li><li>Relacionamentos</li><li>Clareza do papel</li><li>Gestão da mudança</li>
+          </ul>
+          <p class="lead" style="margin-top:16px">São temas de cultura e de liderança. Por isso a NR-1, bem conduzida, é a porta de entrada para transformar a empresa: entender o perfil das pessoas, conhecer a cultura real e desenvolver lideranças e equipes.</p>
+        </div>
+
+        <div class="versus">
+          <div class="vs-obrig">
+            <h3>Olhar de obrigação</h3>
+            <ul class="lista">
+              <li>Questionário aplicado só para cumprir a norma</li>
+              <li>Cada caso visto como problema do indivíduo</li>
+              <li>Resultado arquivado, sem plano de ação</li>
+              <li>O tema volta só no próximo ciclo de avaliação</li>
+            </ul>
+          </div>
+          <div class="vs-cons">
+            <h3>Olhar de consultor</h3>
+            <ul class="lista">
+              <li>Diagnóstico coletivo com instrumentos reconhecidos internacionalmente</li>
+              <li>Riscos lidos como sinais da cultura e da liderança</li>
+              <li>Plano de ação com metas, responsáveis e indicadores</li>
+              <li>Ponto de partida para trabalhar cultura, liderança, equipes e vendas</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="center" style="margin-top:48px;font-size:1.2rem">O caminho que você aprende na disciplina 07</h3>
+        <ol class="caminho">
+          <li>
+            <h3>Diagnóstico coletivo dos riscos</h3>
+            <p>Avaliação de riscos psicossociais com o HSE-IT (Indicator Tool, criado pelo órgão de saúde e segurança do trabalho do Reino Unido) e com o COPSOQ II (Copenhagen Psychosocial Questionnaire).</p>
+            <span class="inst">HSE-IT · COPSOQ II</span>
+          </li>
+          <li>
+            <h3>Aprofundamento na cultura</h3>
+            <p>Leitura da Cultura Real, da Cultura Ideal e do perfil da liderança, para entender de onde os riscos vêm e o que sustenta cada um.</p>
+            <span class="inst">CVAT</span>
+          </li>
+          <li>
+            <h3>Plano de ação e indicadores</h3>
+            <p>Da cultura desejada às metas: plano de ação, segurança psicológica e indicadores anuais para acompanhar a evolução.</p>
+            <span class="inst">Metas · indicadores</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 5. ONDE VOCÊ PODE ATUAR -->
     <section class="sec sec--alt" aria-labelledby="areas-titulo">
       <div class="wrap">
         <div class="narrow center">
           <span class="eyebrow">Onde você pode atuar</span>
           <h2 id="areas-titulo">Uma base de consultor que serve para a sua especialidade</h2>
-          <p class="lead">O mesmo método de diagnóstico se aplica às cinco frentes que mais geram demanda em gestão de pessoas.</p>
+          <p class="lead">No centro, você. Em volta, as demandas de gestão de pessoas que chegam ao gestor. Você sai do MBA preparado para sentar ao lado dele e dizer: <strong>"sobre gestão de pessoas, eu tenho como te ajudar"</strong>.</p>
         </div>
+        <ul class="roda" aria-label="Frentes de atuação do consultor formado no MBA">
+          <li class="roda-centro" aria-hidden="true"><strong>Você, consultor</strong><span>em gestão de pessoas e DHO</span></li>
+          <li style="--i:0">Consultoria empresarial</li>
+          <li style="--i:1">Cultura organizacional</li>
+          <li style="--i:2">Liderança</li>
+          <li class="nr" style="--i:3">NR-1 e riscos psicossociais</li>
+          <li class="nr" style="--i:4">HSE-IT</li>
+          <li class="nr" style="--i:5">COPSOQ II</li>
+          <li style="--i:6">Formação de equipes</li>
+          <li style="--i:7">Equipes de vendas</li>
+          <li style="--i:8">Desenvolvimento pessoal e carreira</li>
+        </ul>
         <div class="areas">
           <article class="area">
             <h3>Cultura organizacional</h3>
@@ -375,7 +536,7 @@
           </article>
           <article class="area">
             <h3>Riscos psicossociais e NR-1</h3>
-            <p>Integrar o diagnóstico de cultura à avaliação de riscos psicossociais que a NR-1 incluiu no gerenciamento de riscos ocupacionais.</p>
+            <p>Conduzir a avaliação de riscos psicossociais da NR-1 com o HSE-IT e o COPSOQ II e aprofundá-la na cultura com o CVAT, até o plano de ação.</p>
             <span class="disc">Disciplinas 06 e 07</span>
           </article>
           <article class="area">
@@ -400,7 +561,7 @@
       </div>
     </section>
 
-    <!-- 4. O MÉTODO CVAT -->
+    <!-- 6. O MÉTODO CVAT -->
     <section class="sec sec--dark" aria-labelledby="metodo-titulo">
       <div class="wrap metodo-grid">
         <div>
@@ -429,7 +590,7 @@
       </div>
     </section>
 
-    <!-- 5. GRADE -->
+    <!-- 7. GRADE -->
     <section class="sec" id="disciplinas" aria-labelledby="grade-titulo">
       <div class="wrap" style="max-width:900px">
         <span class="eyebrow">Matriz curricular</span>
@@ -481,8 +642,8 @@
           <details class="d">
             <summary><span class="n">07</span><h3>Cultura organizacional e riscos psicossociais: do diagnóstico às metas<span class="meta">Autoral CVAT · 40 h</span></h3><span class="seta" aria-hidden="true">+</span></summary>
             <div class="corpo">
-              <p class="saida"><strong>Você sai sabendo:</strong> diagnosticar a cultura real e a desejada, integrar esse diagnóstico à avaliação de riscos psicossociais da NR-1 e transformar tudo em metas acompanhadas por indicadores.</p>
-              <ul><li>Cultura organizacional: níveis da cultura, cultura e clima, ciclo de vida das organizações</li><li>Diagnóstico de cultura com o CVAT: Cultura Real, Cultura Ideal e Valores Coletivos</li><li>Riscos psicossociais e NR-1: diagnóstico coletivo e aprofundamento com o CVAT</li><li>Da cultura desejada às metas: plano de ação, segurança psicológica e indicadores anuais</li></ul>
+              <p class="saida"><strong>Você sai sabendo:</strong> diagnosticar a cultura real e a desejada, integrar esse diagnóstico à avaliação de riscos psicossociais da NR-1 (HSE-IT e COPSOQ II) e transformar tudo em metas acompanhadas por indicadores.</p>
+              <ul><li>Cultura organizacional: níveis da cultura, cultura e clima, ciclo de vida das organizações</li><li>Diagnóstico de cultura com o CVAT: Cultura Real, Cultura Ideal e Valores Coletivos</li><li>Riscos psicossociais e NR-1: diagnóstico coletivo com HSE-IT e COPSOQ II, aprofundamento com o CVAT</li><li>Da cultura desejada às metas: plano de ação, segurança psicológica e indicadores anuais</li></ul>
             </div>
           </details>
           <details class="d d--a">
@@ -503,7 +664,7 @@
       </div>
     </section>
 
-    <!-- 6. COMO FUNCIONA -->
+    <!-- 8. COMO FUNCIONA -->
     <section class="sec sec--alt" aria-labelledby="formato-titulo">
       <div class="wrap">
         <div class="narrow center">
@@ -523,7 +684,7 @@
       </div>
     </section>
 
-    <!-- 7. PARA QUEM É -->
+    <!-- 9. PARA QUEM É -->
     <section class="sec" aria-labelledby="quem-titulo">
       <div class="wrap" style="max-width:960px">
         <span class="eyebrow">Para quem é</span>
@@ -535,6 +696,7 @@
               <li>Profissional de RH ou DHO que quer participar das decisões estratégicas, e não só executá-las</li>
               <li>Consultor, em atividade ou em formação, que quer uma entrega baseada em diagnóstico</li>
               <li>Psicólogo organizacional que quer estruturar a própria frente de consultoria</li>
+              <li>Profissional de RH ou SST que precisa conduzir a avaliação de riscos psicossociais da NR-1 e quer ir além do cumprimento da norma</li>
               <li>Gestor que quer atuar como consultor ou levar método para dentro da empresa</li>
               <li>Profissional que já usa o CVAT e quer formalizar e aprofundar a formação</li>
             </ul>
@@ -551,7 +713,7 @@
       </div>
     </section>
 
-    <!-- 8. QUEM ENSINA -->
+    <!-- 10. QUEM ENSINA -->
     <section class="sec sec--alt" aria-labelledby="docentes-titulo">
       <div class="wrap">
         <div class="narrow center">
@@ -571,7 +733,7 @@
               <img src="../../assets/img/reed-nelson.webp" width="256" height="256" alt="Prof. Dr. Reed Elliot Nelson" loading="lazy" />
               <div><h3>Prof. Dr. Reed Elliot Nelson</h3><span class="papel">Criador do CVAT</span></div>
             </div>
-            <p>Professor Emérito da Universidade de Illinois (EUA), desenvolveu o CVAT na década de 1980, durante o doutorado em Comportamento Organizacional na Universidade de Cornell. Leciona nas disciplinas de Liderança, Cultura organizacional, Empreendedorismo e Consultoria empresarial.</p>
+            <p>Professor Emérito da Universidade de Illinois (EUA), desenvolveu o CVAT na década de 1980, durante o doutorado em Comportamento Organizacional na Universidade de Cornell. Estudioso das áreas de liderança, cultura organizacional, empreendedorismo e consultoria empresarial.</p>
           </article>
           <article class="prof">
             <div class="prof-top">
@@ -600,7 +762,7 @@
       </div>
     </section>
 
-    <!-- 9. OFERTA -->
+    <!-- 11. OFERTA -->
     <section class="sec" id="investimento" aria-labelledby="oferta-titulo">
       <div class="wrap">
         <div class="narrow center">
@@ -633,7 +795,7 @@
       </div>
     </section>
 
-    <!-- 10. PERGUNTAS -->
+    <!-- 12. PERGUNTAS -->
     <section class="sec sec--alt" aria-labelledby="faq-titulo">
       <div class="wrap">
         <div class="narrow center">
@@ -642,6 +804,8 @@
         </div>
         <div class="faq">
           <details><summary>Ainda não atuo como consultor. O MBA serve para mim?</summary><p>Sim. O curso foi desenhado para quem quer construir essa frente, como consultor externo ou dentro do RH. A última disciplina trata da consultoria como negócio: proposta, precificação, contrato e captação de clientes.</p></details>
+          <details><summary>O MBA prepara para a avaliação de riscos psicossociais da NR-1?</summary><p>Sim, é um dos focos da disciplina 07. Você aprende a conduzir o diagnóstico coletivo com o HSE-IT e o COPSOQ II, a aprofundá-lo na cultura com o CVAT e a transformar o resultado em plano de ação com metas e indicadores. A disciplina 06 dá a base de saúde e segurança do trabalho para conversar com a área de SST.</p></details>
+          <details><summary>Por que o curso fala em DHO?</summary><p>DHO é desenvolvimento humano organizacional: o estágio em que a empresa deixa de ver as pessoas apenas como recurso e passa a desenvolvê-las alinhadas à estratégia. É onde o consultor em gestão de pessoas atua, e é a lógica que conduz todas as disciplinas.</p></details>
           <details><summary>Preciso já conhecer ou usar o CVAT?</summary><p>Não. A primeira disciplina apresenta a origem, as dimensões e a leitura do CVAT desde o início. Quem já usa a ferramenta aprofunda a interpretação e passa a aplicá-la em liderança, cultura, vendas e consultoria.</p></details>
           <details><summary>Tenho pouco tempo. Consigo acompanhar?</summary><p>O curso é 100% online e dura 12 meses, em 9 disciplinas de 40 horas. As videoaulas são gravadas e os encontros ao vivo também ficam gravados, para você assistir quando puder.</p></details>
           <details><summary>Tem TCC?</summary><p>Não. A avaliação é uma prova ao final de cada disciplina.</p></details>
@@ -653,7 +817,7 @@
       </div>
     </section>
 
-    <!-- 11. ÚLTIMO CHAMADO -->
+    <!-- 13. ÚLTIMO CHAMADO -->
     <section class="sec sec--dark final" aria-labelledby="final-titulo">
       <div class="wrap">
         <h2 id="final-titulo">Comece 2027 como consultor em gestão de pessoas</h2>
