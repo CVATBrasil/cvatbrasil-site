@@ -244,13 +244,18 @@
 
     /* Docentes */
     .profs { display: grid; gap: 16px; margin-top: 28px; }
-    .prof { background: #fff; border: 1px solid var(--g200); border-radius: 16px; padding: 22px; }
-    .prof--lead { border-top: 4px solid var(--coral); }
+    .prof { background: #fff; border: 1px solid var(--g200); border-top: 4px solid var(--coral); border-radius: 16px; padding: 22px; display: flex; flex-direction: column; }
     .prof h3 { font-size: 1.08rem; }
-    .prof .papel { display: block; margin: 4px 0 12px; font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--coral); }
-    .prof p { font-size: .92rem; line-height: 1.7; color: var(--g600); }
+    .prof .papel { display: block; margin-top: 4px; font-size: .74rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--coral); }
+    .prof p { font-size: .92rem; line-height: 1.7; color: var(--g600); margin-top: 16px; }
     .prof-top { display: flex; gap: 14px; align-items: center; }
     .prof-top img { width: 72px; height: 72px; flex-shrink: 0; border-radius: 50%; object-fit: cover; }
+    /* Desktop: cabeçalhos (foto + nome + cargo) com a mesma altura nos três cartões,
+       para fotos e textos começarem na mesma linha */
+    @media (min-width: 900px) {
+      .profs { grid-template-rows: auto 1fr; }
+      .prof { display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: 0; }
+    }
     .profs-mais { display: grid; gap: 10px; margin-top: 16px; }
     .profs-mais div { background: #fff; border: 1px solid var(--g200); border-radius: 12px; padding: 14px 16px; font-size: .86rem; color: var(--g600); }
     .profs-mais strong { display: block; color: var(--g900); }
@@ -554,7 +559,7 @@
           <h2 id="docentes-titulo">Aprenda com quem criou o CVAT e com quem o aplica há 25 anos</h2>
         </div>
         <div class="profs">
-          <article class="prof prof--lead">
+          <article class="prof">
             <div class="prof-top">
               <img src="../../assets/img/clovis-soler.webp" width="552" height="552" alt="Prof. Dr. Clovis Soler" loading="lazy" />
               <div><h3>Prof. Dr. Clovis Soler Gines Júnior</h3><span class="papel">Coordenador · Representante do CVAT no Brasil</span></div>
@@ -570,8 +575,8 @@
           </article>
           <article class="prof">
             <div class="prof-top">
-              <img src="../../assets/img/max-gines.webp" width="256" height="256" alt="Max Gines" loading="lazy" />
-              <div><h3>Max Gines</h3><span class="papel">Master Trainer da ferramenta CVAT</span></div>
+              <img src="../../assets/img/max-gines.webp" width="256" height="256" alt="Profa. Max Gines" loading="lazy" />
+              <div><h3>Profa. Max Gines</h3><span class="papel">Master Trainer da ferramenta CVAT</span></div>
             </div>
             <p>Responsável pela formação de profissionais no uso do CVAT. Atende empresários e altos executivos e participou de diversos projetos de carreira e desenvolvimento humano. Formada em Administração, com MBA em Gestão de Pessoas, é psicanalista e está concluindo a graduação em Psicologia. Leciona nas disciplinas de Perfil, Carreira e Vendas.</p>
           </article>
