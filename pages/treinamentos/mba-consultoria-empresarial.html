@@ -149,9 +149,6 @@
     body.encerrada .oferta-fechada { display: block; }
 
     /* Topo */
-    .bar { background: #fff; }
-    .bar .wrap { display: flex; align-items: center; height: 56px; }
-    .bar img { height: 40px; width: auto; }
     .hero { background: radial-gradient(120% 80% at 100% 0, var(--navy-2) 0, var(--navy) 60%); color: #fff; padding: 28px 0 40px; }
     .hero-grid { display: grid; gap: 32px; align-items: center; }
     .hero h1 { color: #fff; font-size: clamp(1.7rem, 5.6vw, 2.75rem); line-height: 1.2; letter-spacing: -.01em; }
@@ -371,11 +368,7 @@
 <body>
   <a href="#conteudo" class="skip-link">Ir para o conteúdo principal</a>
 
-  <header class="bar">
-    <div class="wrap">
-      <img src="../../assets/img/logo_cvat.webp" width="322" height="171" alt="CVAT Brasil" />
-    </div>
-  </header>
+  <div id="header-placeholder"></div>
 
   <main id="conteudo">
 
@@ -386,7 +379,7 @@
           <h1 id="hero-titulo"><span class="k">MBA em Consultoria Empresarial e DHO com ênfase na metodologia CVAT</span>Torne-se <em>consultor em gestão de pessoas</em>, com método de diagnóstico e certificação universitária</h1>
           <p class="hero-sub">A base para atuar em cultura, liderança, riscos psicossociais e NR-1, equipes e vendas. 100% online, com encontros ao vivo, em 2027.</p>
           <div class="oferta-aberta">
-            <a class="cta" data-cta data-src="topo" href="#investimento">Quero me tornar consultor</a>
+            <a class="cta" href="#o-mba">Quero conhecer o MBA</a>
           </div>
           <div class="oferta-fechada">
             <a class="cta" data-wa href="#">Falar com a equipe no WhatsApp</a>
@@ -407,16 +400,12 @@
             <li>Duração <strong>12 meses · início jan/2027</strong></li>
             <li>Avaliação <strong>1 prova por disciplina · sem TCC</strong></li>
           </ul>
-          <div class="preco oferta-aberta">
-            <b>R$ 2.000</b>
-            <span>à vista, 12x de R$ 200 ou 18x de R$ 144,47 · até 31/12/2026</span>
-          </div>
         </aside>
       </div>
     </section>
 
     <!-- 2. O PROBLEMA -->
-    <section class="sec" aria-labelledby="problema-titulo">
+    <section class="sec" id="o-mba" aria-labelledby="problema-titulo">
       <div class="wrap narrow">
         <span class="eyebrow">O problema</span>
         <h2 id="problema-titulo">Você já entende de pessoas. Falta o método que transforma isso em consultoria.</h2>
@@ -876,13 +865,8 @@
     </section>
   </main>
 
-  <footer class="rodape">
-    <div class="wrap">
-      CVAT Brasil Treinamentos e Consultoria LTDA · CNPJ 18.574.831/0001-32 ·
-      <a href="../privacidade.html">Política de Privacidade</a> ·
-      <a href="mailto:cvat@cvatbrasil.com">cvat@cvatbrasil.com</a>
-    </div>
-  </footer>
+  <div id="footer-placeholder"></div>
+  <script src="../../assets/js/main.js?v=3" defer></script>
 
   <script>
   /*

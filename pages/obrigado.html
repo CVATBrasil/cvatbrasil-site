@@ -13,8 +13,20 @@
     gtag('config', 'G-HSEYX6K0FM');
   </script>
 
-  <title>Obrigado pelo contato! | CVAT Brasil</title>
-  <meta name="description" content="Recebemos sua mensagem. Nossa equipe entrará em contato em até 1 dia útil." />
+
+  <!-- Meta Pixel — Pixel Oficial C-VAT BRASIL (único pixel do site). Lead: chegada após envio de formulário -->
+  <script>
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+  document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1999461314138324');
+  fbq('track', 'PageView');
+  fbq('track', 'Lead');
+  </script>
+  <title>Obrigado! Recebemos sua mensagem | CVAT Brasil</title>
+  <meta name="description" content="Recebemos sua mensagem. Nossa equipe entrará em contato o mais breve possível." />
   <meta name="robots" content="noindex, nofollow" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -167,6 +179,9 @@
       flex-shrink: 0;
       font-weight: 700;
     }
+    .obrigado-redes { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+    .obrigado-redes a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--color-gray-200); color: var(--color-blue); font-size: var(--text-sm); font-weight: 600; text-decoration: none; }
+    .obrigado-redes a:hover { border-color: var(--color-coral); color: var(--color-coral); }
   </style>
   <link rel="preload" href="../components/header.html" as="fetch" crossorigin />
   <link rel="preload" href="../components/footer.html" as="fetch" crossorigin />
@@ -175,73 +190,44 @@
 <body>
 
   <a href="#main-content" class="skip-link">Ir para o conteúdo principal</a>
-  <div class="page-loader" id="page-loader" aria-hidden="true"><div class="loader-spinner"></div></div>
   <div id="header-placeholder"></div>
 
   <main id="main-content">
     <div class="obrigado-page">
       <div class="container">
-        <div class="obrigado-card" data-reveal>
-
-          <!-- Ícone de confirmação -->
+        <div class="obrigado-card">
           <div class="obrigado-icon" aria-hidden="true">
             <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
               <path d="M10 20l7 7 13-14" stroke="var(--color-green)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </div>
-
-          <h1>Mensagem recebida!</h1>
+          <h1>Obrigado! Recebemos sua mensagem.</h1>
           <p>
-            Obrigado pelo contato. Nossa equipe analisará sua solicitação e retornará em até <strong>1 dia útil</strong> pelo e-mail ou telefone informado.
+            Nossa equipe vai analisar o que você enviou e entrará em contato <strong>o mais breve possível</strong>, pelo e-mail ou telefone informado.
           </p>
 
-          <!-- Próximos passos -->
-          <div class="obrigado-steps" aria-label="Próximos passos">
-            <div class="obrigado-step">
-              <div class="obrigado-step-num" aria-hidden="true">1</div>
-              <div>
-                <div class="obrigado-step-title">Confirmação por e-mail</div>
-                <p class="obrigado-step-desc">Você receberá uma cópia da sua mensagem no e-mail informado nos próximos minutos.</p>
-              </div>
-            </div>
-            <div class="obrigado-step">
-              <div class="obrigado-step-num" aria-hidden="true">2</div>
-              <div>
-                <div class="obrigado-step-title">Análise pela nossa equipe</div>
-                <p class="obrigado-step-desc">Um especialista revisará seu contexto e preparará a melhor proposta para a sua realidade.</p>
-              </div>
-            </div>
-            <div class="obrigado-step">
-              <div class="obrigado-step-num" aria-hidden="true">3</div>
-              <div>
-                <div class="obrigado-step-title">Retorno em até 1 dia útil</div>
-                <p class="obrigado-step-desc">Entraremos em contato pelo canal que você preferir — e-mail, telefone ou WhatsApp.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- CTAs -->
           <div class="obrigado-actions">
-            <a href="../index.html" class="btn btn-primary">Voltar para o início</a>
-            <a href="blog/index.html" class="btn btn-secondary">Ver artigos do blog</a>
+            <a href="https://wa.me/5511982878486?text=Ol%C3%A1!%20Acabei%20de%20enviar%20uma%20mensagem%20pelo%20site%20da%20CVAT%20Brasil." class="btn btn-primary" target="_blank" rel="noopener noreferrer">Falar agora no WhatsApp</a>
+            <a href="../index.html" class="btn btn-secondary">Voltar para o início</a>
           </div>
 
           <hr class="obrigado-divider" />
 
-          <!-- Conteúdo sugerido -->
-          <p class="obrigado-blog-title">Enquanto aguarda, leia sobre:</p>
+          <p class="obrigado-blog-title">Enquanto isso, conheça nossos cursos:</p>
           <div class="obrigado-blog-links">
-            <a href="blog/index.html" class="obrigado-blog-link">
-              NR-01 atualizada: tudo que sua empresa precisa documentar
-            </a>
-            <a href="blog/index.html" class="obrigado-blog-link">
-              Burnout no trabalho: como identificar antes que vire afastamento
-            </a>
-            <a href="blog/index.html" class="obrigado-blog-link">
-              COPSOQ III: guia prático para empresas brasileiras
-            </a>
+            <a href="treinamentos/mba-consultoria-empresarial.html" class="obrigado-blog-link">MBA em Consultoria Empresarial e DHO com ênfase na metodologia CVAT</a>
+            <a href="treinamentos/cvat-aplicado.html" class="obrigado-blog-link">CVAT Aplicado ao Desenvolvimento Pessoal e Profissional</a>
+            <a href="blog/index.html" class="obrigado-blog-link">Artigos do blog sobre valores, cultura e liderança</a>
           </div>
 
+          <hr class="obrigado-divider" />
+
+          <p class="obrigado-blog-title">Acompanhe a CVAT Brasil</p>
+          <div class="obrigado-redes">
+            <a href="https://www.instagram.com/cvat.brasil/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.facebook.com/valorespessoais" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a href="https://www.linkedin.com/company/cvatbrasil/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
         </div>
       </div>
     </div>

@@ -16,11 +16,10 @@ Redirect 301 /consultor-empresarial-cvat/    /pages/treinamentos/mba-consultoria
 Redirect 301 /especialista-em-carreira-cvat/ /pages/treinamentos/cvat-aplicado.html
 Redirect 301 /desenvolvimento-humano-cvat/   /pages/treinamentos/cvat-aplicado.html
 Redirect 301 /atendimento-individual/        /pages/diagnostico
-Redirect 301 /pages/treinamentos.html         /pages/treinamentos/mba-consultoria-empresarial.html
 Redirect 301 /pages/para-consultores.html     /pages/treinamentos/mba-consultoria-empresarial.html
 Redirect 301 /pages/para-empresas.html        /pages/treinamentos/mba-consultoria-empresarial.html
 Redirect 301 /pages/para-rh.html              /pages/treinamentos/mba-consultoria-empresarial.html
-Redirect 301 /pages/teste-treinamentos.html   /pages/treinamentos/mba-consultoria-empresarial.html
+Redirect 301 /pages/teste-treinamentos.html   /pages/treinamentos.html
 Redirect 301 /pages/solucoes/cvat.html        /
 
 # ── 3. Diretórios com arquivo .html correspondente → serve internamente

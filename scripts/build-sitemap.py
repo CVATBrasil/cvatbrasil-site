@@ -24,6 +24,7 @@ STATIC_PAGES = [
     ('/',                                   'weekly',   '1.0',    TODAY),
     ('/pages/treinamentos/mba-consultoria-empresarial.html', 'weekly', '1.0', TODAY),
     ('/pages/treinamentos/cvat-aplicado.html', 'monthly', '0.9', TODAY),
+    ('/pages/treinamentos.html',            'monthly',  '0.8',    TODAY),
     ('/pages/diagnostico.html',             'monthly',  '0.8',    TODAY),
     ('/pages/blog/',                        'weekly',   '0.8',    TODAY),
     ('/pages/sobre.html',                   'monthly',  '0.6',    TODAY),

@@ -159,6 +159,19 @@
     .empresas h2 { margin-bottom: 8px; }
     .empresas .acoes { display: flex; flex-wrap: wrap; gap: 8px 24px; }
     .empresas .link { color: var(--navy); }
+    /* Conteúdo e redes */
+    .artigos { display: grid; gap: 12px; margin-top: 28px; }
+    .artigo { display: block; background: #fff; border: 1px solid var(--g200); border-radius: 14px; padding: 20px; text-decoration: none; transition: border-color .18s, box-shadow .18s; }
+    .artigo:hover, .artigo:focus-visible { border-color: var(--coral); box-shadow: 0 6px 18px rgba(1,22,51,.08); }
+    .artigo span { display: block; font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--coral); margin-bottom: 6px; }
+    .artigo strong { font-family: var(--font-display, 'Sora', sans-serif); font-size: 1rem; line-height: 1.4; color: var(--g900); }
+    @media (min-width: 860px) { .artigos { grid-template-columns: repeat(3, 1fr); } }
+    .redes { margin-top: 40px; text-align: center; }
+    .redes p { font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--g500); margin-bottom: 12px; }
+    .redes ul { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+    .redes a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #fff; border: 1px solid var(--g200); color: var(--navy); font-weight: 600; text-decoration: none; }
+    .redes a:hover, .redes a:focus-visible { border-color: var(--coral); color: var(--coral); }
+
     @media (min-width: 900px) { .empresas { grid-template-columns: 1.4fr 1fr; padding: 36px; } }
   </style>
 </head>
@@ -172,11 +185,11 @@
     <section class="hero" aria-labelledby="hero-titulo">
       <div class="wrap hero-grid">
         <div>
-          <h1 id="hero-titulo"><span class="k">CVAT Brasil</span>Desenvolva pessoas. <em>Transforme negócios.</em></h1>
-          <p class="hero-sub">Diagnóstico de valores pessoais e cultura organizacional com o CVAT, criado na Universidade de Cornell, e formação de consultores em gestão de pessoas.</p>
+          <h1 id="hero-titulo"><span class="k">CVAT Brasil · Valores pessoais e cultura</span>Entenda o que move as pessoas <em>e a cultura da sua empresa</em></h1>
+          <p class="hero-sub">O CVAT é um instrumento científico, criado na Universidade de Cornell, que mede valores pessoais e cultura organizacional. Aqui você aprende a aplicá-lo, com certificação universitária, ou leva o diagnóstico para a sua empresa.</p>
           <div class="hero-acoes">
-            <a class="cta" href="./pages/treinamentos/mba-consultoria-empresarial.html">Conheça o MBA</a>
-            <a class="link" href="#formacoes">Ver as formações</a>
+            <a class="cta" href="./pages/treinamentos.html">Conheça os cursos</a>
+            <a class="link" href="./pages/diagnostico.html">Quero aplicar na minha empresa</a>
           </div>
         </div>
         <aside class="prova" aria-label="Por que a CVAT Brasil">
@@ -259,11 +272,12 @@
             <ul>
               <li>60 horas, com certificado de extensão</li>
               <li>Acesso à Plataforma CVAT</li>
-              <li>Encontros com o mentor</li>
+              <li>Encontros com Clovis Soler</li>
             </ul>
             <a class="link" href="./pages/treinamentos/cvat-aplicado.html">Conheça a formação CVAT Aplicado</a>
           </article>
         </div>
+        <p class="center" style="margin-top:20px"><a class="link" style="color:var(--navy)" href="./pages/treinamentos.html">Ver todos os cursos</a></p>
       </div>
     </section>
 
@@ -279,6 +293,40 @@
             <a class="link" href="./pages/diagnostico.html">Solicitar diagnóstico</a>
             <a class="link" href="./pages/contato.html">Falar com um especialista</a>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CONTEÚDO E REDES -->
+    <section class="sec sec--alt" aria-labelledby="conteudo-titulo">
+      <div class="wrap">
+        <div class="narrow center">
+          <span class="eyebrow">Conteúdo</span>
+          <h2 id="conteudo-titulo">Aprenda mais sobre valores, cultura e liderança</h2>
+        </div>
+        <div class="artigos">
+          <a class="artigo" href="./pages/blog/cvat-como-ferramenta-para-o-desenvolvimento-de-liderancas.html">
+            <span>Liderança</span>
+            <strong>CVAT como ferramenta para o desenvolvimento de lideranças</strong>
+          </a>
+          <a class="artigo" href="./pages/blog/valores-pessoais-cultura-e-estrategia-empresarial-a-base-de-empresas-familiares.html">
+            <span>Cultura</span>
+            <strong>Valores pessoais, cultura e estratégia empresarial</strong>
+          </a>
+          <a class="artigo" href="./pages/blog/como-o-cvat-pode-ajudar-consultores-a-resolver-conflitos-criticos-nas-empresas.html">
+            <span>Consultoria</span>
+            <strong>Como o CVAT ajuda consultores a resolver conflitos críticos nas empresas</strong>
+          </a>
+        </div>
+        <p class="center" style="margin-top:20px"><a class="link" style="color:var(--navy)" href="./pages/blog/index.html">Ver todos os artigos do blog</a></p>
+
+        <div class="redes">
+          <p>Acompanhe a CVAT Brasil</p>
+          <ul>
+            <li><a href="https://www.instagram.com/cvat.brasil/" target="_blank" rel="noopener noreferrer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>Instagram</a></li>
+            <li><a href="https://www.facebook.com/valorespessoais" target="_blank" rel="noopener noreferrer"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 00-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg>Facebook</a></li>
+            <li><a href="https://www.linkedin.com/company/cvatbrasil/" target="_blank" rel="noopener noreferrer"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn</a></li>
+          </ul>
         </div>
       </div>
     </section>

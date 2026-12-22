@@ -227,11 +227,15 @@
   <link rel="preload" href="../../components/header.html" as="fetch" crossorigin />
   <link rel="preload" href="../../components/footer.html" as="fetch" crossorigin />
   <link rel="preload" href="../../components/clientes-section.html" as="fetch" crossorigin />
+  <style>
+    /* Com o topo do site visível, a primeira dobra precisa de menos respiro no celular */
+    @media (max-width: 767px) { .course-hero { padding-top: var(--space-10, 40px); } }
+  </style>
 </head>
 <body>
 
   <a href="#main-content" class="skip-link">Ir para o conteúdo principal</a>
-  <div id="header-placeholder" style="display:none"></div>
+  <div id="header-placeholder"></div>
 
   <main id="main-content">
 
